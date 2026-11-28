@@ -1119,7 +1119,7 @@ def specs_table_html(specs: Dict[str, Any]) -> str:
         return "<p>No specs available.</p>"
     rows = []
     for k in sorted(specs.keys(), key=lambda x: str(x).lower()):
-        rows.append(f"<tr><th>{escape(str(k))}</th><td>{escape(str(specs[k]))}</td></tr>")
+        rows.append(f"<tr><th>{escape(_spec_label(k))}</th><td>{escape(str(specs[k]))}</td></tr>")
     return "<table><tbody>" + "".join(rows) + "</tbody></table>"
 
 
@@ -1303,7 +1303,7 @@ def key_specs_grid(specs: Any) -> str:
         return '<p class="specs-empty">Full specifications below.</p>'
     cells = []
     for k, v in items[:6]:
-        label = escape(str(k).replace("_", " ").title())
+        label = escape(_spec_label(k))
         cells.append(f'<div class="spec-cell"><span class="spec-label">{label}</span><span class="spec-value">{escape(str(v))}</span></div>')
     return '<div class="spec-grid">' + "".join(cells) + "</div>"
 
@@ -1710,7 +1710,10 @@ def build_guide_head_extra(guide: Dict[str, Any], site_url: str, site_name: str,
 COMPARE_OUT = ROOT / "compare"
 
 
-SPEC_LABELS = {"anc": "Noise cancelling", "battery_hours_buds": "Battery, earbuds (hours)", "battery_hours_total": "Battery, with case (hours)",
+SPEC_LABELS = {"usb_ports": "USB ports", "ac_outlets": "AC outlets", "os": "OS", "cadr_dust": "CADR (dust)", "cadr_pollen": "CADR (pollen)",
+               "cadr_smoke": "CADR (smoke)", "nfc_payments": "NFC payments", "energy_star": "Energy Star", "camera_mp": "Camera (MP)",
+               "coverage_sqft": "Coverage (sq ft)", "ada_accepted": "ADA accepted", "charge_time_wall_min": "Wall charge time (min)",
+               "anc": "Noise cancelling", "battery_hours_buds": "Battery, earbuds (hours)", "battery_hours_total": "Battery, with case (hours)",
                "weight_g_per_bud": "Weight per earbud (g)", "warranty_years": "Warranty (years)", "battery_life_hours": "Battery life (hours)",
                "battery_life_min": "Battery life (minutes)", "suction_pa": "Suction (Pa)", "noise_db": "Noise (dB)", "gps": "GPS", "ecg": "ECG",
                "display_size_mm": "Display size (mm)", "pump_bars": "Pump pressure (bars)", "portafilter_mm": "Portafilter (mm)",
@@ -1721,8 +1724,10 @@ def _spec_label(k: str) -> str:
     k = as_str(k)
     if k in SPEC_LABELS:
         return SPEC_LABELS[k]
-    m = re.match(r"^(.*)_(mm|g|ml|oz|pa|db|min|hours|mah|w|in)$", k)
-    unit = {"mm": "mm", "g": "g", "ml": "ml", "oz": "oz", "pa": "Pa", "db": "dB", "min": "min", "hours": "hours", "mah": "mAh", "w": "W", "in": "in"}
+    m = re.match(r"^(.*)_(mm|g|ml|oz|pa|db|min|hours|mah|w|in|lbs|lb|wh|watts|years|inches|ft|kg|cups|qt|mph|miles|gb|tb|hz|nits)$", k)
+    unit = {"mm": "mm", "g": "g", "ml": "ml", "oz": "oz", "pa": "Pa", "db": "dB", "min": "min", "hours": "hours", "mah": "mAh", "w": "W", "in": "in",
+            "lbs": "lbs", "lb": "lbs", "wh": "Wh", "watts": "W", "years": "years", "inches": "in", "ft": "ft", "kg": "kg", "cups": "cups", "qt": "qt",
+            "mph": "mph", "miles": "miles", "gb": "GB", "tb": "TB", "hz": "Hz", "nits": "nits"}
     if m:
         base = m.group(1).replace("_", " ")
         return f"{base[:1].upper()}{base[1:]} ({unit[m.group(2)]})"
