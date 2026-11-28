@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-28T18:14:56.691359+00:00",
+  "fetched_at": "2026-11-28T19:58:43.335206+00:00",
   "requested": [
     "B09TQZP9CL",
     "B0BGVYQ8CC",
@@ -625,7 +625,7 @@
     },
     "B0HF478B8L": {
       "has_offer": true,
-      "availability_type": "LEADTIME"
+      "availability_type": "IN_STOCK"
     },
     "B0GKNQRS57": {
       "has_offer": true,
@@ -1013,7 +1013,7 @@
     },
     "B07M6VTWZJ": {
       "has_offer": true,
-      "availability_type": "IN_STOCK_SCARCE"
+      "availability_type": "OUT_OF_STOCK"
     },
     "B0DQLSBYG3": {
       "has_offer": true,
