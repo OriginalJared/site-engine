@@ -20,7 +20,7 @@
   "deal_badge": "Cyber Monday Deal",
   "deal_end": "2026-12-20T07:59:59Z",
   "has_offer": true,
-  "availability_type": "IN_STOCK",
-  "availability_message": "In Stock",
-  "fetched_at": "2026-11-28T19:58:40.389079+00:00"
+  "availability_type": "LEADTIME",
+  "availability_message": "Usually ships within 2 to 5 weeks",
+  "fetched_at": "2026-11-29T18:42:42.631254+00:00"
 }

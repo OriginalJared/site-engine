@@ -12,15 +12,15 @@
   ],
   "title_raw": "Apple AirPods Pro (2nd Generation) Wireless Ear Buds with USB-C Charging, Up to 2X More Active Noise Cancelling Bluetooth Headphones, Transparency Mode, Adaptive, Personalized Spatial Audio, White",
   "title_clean": "Apple AirPods Pro (2nd Generation) Wireless Ear Buds with USB-C",
-  "price_usd": null,
-  "price_display": null,
+  "price_usd": 266.01,
+  "price_display": "$266.01",
   "was_price_usd": null,
   "was_price_label": null,
   "savings_percent": null,
   "deal_badge": null,
   "deal_end": null,
   "has_offer": true,
-  "availability_type": "OUT_OF_STOCK",
-  "availability_message": "Currently unavailable.",
-  "fetched_at": "2026-11-28T19:58:40.465970+00:00"
+  "availability_type": "IN_STOCK",
+  "availability_message": "In Stock",
+  "fetched_at": "2026-11-29T18:42:42.705986+00:00"
 }
