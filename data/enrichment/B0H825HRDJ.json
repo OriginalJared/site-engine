@@ -1,0 +1,26 @@
+{
+  "asin": "B0H825HRDJ",
+  "image": "https://m.media-amazon.com/images/I/31LQmANaghL._SL500_.jpg",
+  "image_hi": null,
+  "gallery": [
+    "https://m.media-amazon.com/images/I/31LQmANaghL._SL500_.jpg",
+    "https://m.media-amazon.com/images/I/41JSi+G+duL._SL500_.jpg",
+    "https://m.media-amazon.com/images/I/41EsJ8aocyL._SL500_.jpg",
+    "https://m.media-amazon.com/images/I/412mDwTpddL._SL500_.jpg",
+    "https://m.media-amazon.com/images/I/51pZW0MmVvL._SL500_.jpg",
+    "https://m.media-amazon.com/images/I/51OdqWORy+L._SL500_.jpg"
+  ],
+  "title_raw": "eufy Security SoloCam S340 (microSD Storage), 3K Dual-Lens Solar Camera | 360° Coverage, Pan & Tilt, No Blind Spots, AI Detection & Tracking, Color Night Vision, No Monthly Fee, Expandable Storage",
+  "title_clean": "eufy Security SoloCam S340 (microSD Storage)",
+  "price_usd": 104.99,
+  "price_display": "$104.99",
+  "was_price_usd": 199.99,
+  "was_price_label": "List Price:",
+  "savings_percent": 48,
+  "deal_badge": "Ends in ",
+  "deal_end": "2026-12-01T07:55:00Z",
+  "has_offer": true,
+  "availability_type": "IN_STOCK",
+  "availability_message": "In Stock",
+  "fetched_at": "2026-11-30T23:24:33.772220+00:00"
+}

@@ -10,15 +10,15 @@
   ],
   "title_raw": "Hoka, Ice Water Evening Primrose, 10 US | Trail running shoes",
   "title_clean": "Hoka, Ice Water Evening Primrose, 10 US",
-  "price_usd": 127.28,
-  "price_display": "$127.28",
+  "price_usd": null,
+  "price_display": null,
   "was_price_usd": null,
   "was_price_label": null,
   "savings_percent": null,
   "deal_badge": null,
   "deal_end": null,
   "has_offer": true,
-  "availability_type": "AVAILABLE_DATE",
-  "availability_message": "",
-  "fetched_at": "2026-11-29T18:42:42.668739+00:00"
+  "availability_type": "OUT_OF_STOCK",
+  "availability_message": "Currently unavailable.",
+  "fetched_at": "2026-11-30T23:24:33.791240+00:00"
 }
