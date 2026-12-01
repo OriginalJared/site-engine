@@ -12,15 +12,15 @@
   ],
   "title_raw": "Sony WH-1000XM5 Premium Noise Cancelling Wireless Headphones, Black | Auto NC Optimizer, Up to 30 Hrs of Battery, Carrying Case, Crystal Clear Calls, Touch Control, Multipoint Connection",
   "title_clean": "Sony WH-1000XM5 Premium Noise Cancelling Wireless Headphones",
-  "price_usd": null,
-  "price_display": null,
-  "was_price_usd": null,
-  "was_price_label": null,
-  "savings_percent": null,
+  "price_usd": 248.0,
+  "price_display": "$248.00",
+  "was_price_usd": 399.99,
+  "was_price_label": "List Price:",
+  "savings_percent": 38,
   "deal_badge": null,
   "deal_end": null,
   "has_offer": true,
-  "availability_type": "OUT_OF_STOCK",
-  "availability_message": "Currently unavailable.",
-  "fetched_at": "2026-11-30T23:24:33.784311+00:00"
+  "availability_type": "IN_STOCK",
+  "availability_message": "In Stock",
+  "fetched_at": "2026-12-01T19:55:19.290038+00:00"
 }
