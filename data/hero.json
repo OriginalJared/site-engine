@@ -26,9 +26,9 @@
   ],
   "lead": {
     "category": "gifts",
-    "kicker": "Black Friday",
-    "headline": "Black Friday Is Here. These Are the Gifts Worth Grabbing First",
-    "dek": "Every pick is in stock and checked against live Amazon data each day, so you can skip the endless scrolling and go straight to the good stuff.",
+    "kicker": "Gift Guide",
+    "headline": "Christmas Is Coming: The Gifts Worth Giving This Year",
+    "dek": "Every pick is in stock and checked against live Amazon data each day, so you can skip the endless scrolling and find something they'll actually use.",
     "images": [
       "apple-watch-series-10",
       "sony-wh-1000xm5",
@@ -45,10 +45,18 @@
       "color": "yellow"
     },
     {
+      "guide": "how-to-choose-a-coffee-maker",
+      "headline": "Better Mornings: How to Pick a Coffee Maker You'll Love"
+    },
+    {
       "category": "robot-vacuums",
       "image": "dreame-x50-ultra",
       "headline": "Never Push a Mop Again: The Robot That Vacuums, Mops and Cleans Itself",
       "color": "mint"
+    },
+    {
+      "guide": "how-to-choose-a-mattress",
+      "headline": "Sleep Better in 2027: How to Choose the Right Mattress"
     },
     {
       "category": "over-ear-headphones",
