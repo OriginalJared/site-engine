@@ -459,9 +459,31 @@ def cat_products(cat: Dict[str, Any], products_by_niche: Dict[str, List[Dict[str
     return m or list(nprods)
 
 
-def photo_card_html(href: str, title: str, desc: str, prods: List[Dict[str, Any]], i: int, cta: str = "", kicker: str = "") -> str:
+def gphoto_url(g: Any, w: int = 1200, h: int = 800) -> str:
+    """Sized URL for a guide's Pexels scene photo, or "" if it has none."""
+    p = g.get("photo") if isinstance(g, dict) else None
+    u = as_str(p.get("url")) if isinstance(p, dict) else ""
+    if not u.startswith("https://images.pexels.com/"):
+        return ""
+    return u.split("?", 1)[0] + f"?auto=compress&cs=tinysrgb&w={w}&h={h}&fit=crop"
+
+
+def guide_photo_html(p: Any) -> str:
+    """Scene photo for a guide hero (Pexels, hotlinked). Never shown beside product picks."""
+    if not isinstance(p, dict) or not as_str(p.get("url")).startswith("https://images.pexels.com/"):
+        return ""
+    url = escape(as_str(p.get("url")))
+    alt = escape(as_str(p.get("alt")))
+    cr = escape(as_str(p.get("credit")) or "Pexels")
+    cu = escape(as_str(p.get("credit_url")) or "https://www.pexels.com/")
+    return (f'<figure class="guide-photo"><img src="{url}" alt="{alt}" width="1200" height="800" fetchpriority="high" />'
+            f'<figcaption>Photo: <a href="{cu}" target="_blank" rel="nofollow noopener">{cr}</a></figcaption></figure>')
+
+
+def photo_card_html(href: str, title: str, desc: str, prods: List[Dict[str, Any]], i: int, cta: str = "", kicker: str = "", photo: str = "", photo_alt: str = "") -> str:
     tint = PASTELS[i % len(PASTELS)]
-    trio = photo_trio_html(_rated(prods))
+    trio = (f'<div class="pc-photo"><img src="{escape(photo, quote=True)}" alt="{escape(photo_alt, quote=True)}" loading="lazy" /></div>'
+            if photo else photo_trio_html(_rated(prods)))
     k = f'<p class="pc-kicker">{escape(kicker)}</p>' if kicker else ""
     c = f'<span class="pc-cta">{cta}</span>' if cta else ""
     return (f'<a class="photo-card" href="{escape(href, quote=True)}" style="--tint:{tint}">'
@@ -534,13 +556,14 @@ def build_homepage(categories: List[Dict[str, Any]], products_by_niche: Dict[str
         gift_block = ('<section class="home-block gift-block">'
                       '<div class="block-head"><h2>Holiday Gift Guides</h2>'
                       f'<a class="block-head-link" href="{hub_href_for("gifts")}">See all gift guides &rarr;</a></div>'
-                      '<p class="block-sub">Hand-picked, verified-in-stock gifts for everyone on your list &mdash; ready for Black Friday.</p>'
+                      '<p class="block-sub">Hand-picked, verified-in-stock gifts for everyone on your list &mdash; ready for the holidays.</p>'
                       '<div class="photo-grid photo-grid-4">' + "".join(cards) + '</div></section>')
 
     guides_block = ""
     if guides:
         cards = []
-        for g in guides[:6]:
+        _gord = [g for g in guides if gphoto_url(g)] + [g for g in guides if not gphoto_url(g)]
+        for g in _gord[:6]:
             gslug = as_str(g.get("slug"))
             gtitle = as_str(g.get("title"))
             gdesc = as_str(g.get("description"))
@@ -549,7 +572,8 @@ def build_homepage(categories: List[Dict[str, Any]], products_by_niche: Dict[str
             href = escape(f"/guides/{gslug}/", quote=True)
             cards.append(photo_card_html(f"/guides/{gslug}/", gtitle, gdesc,
                                          products_by_niche.get(as_str(g.get("niche")), []), len(cards) + 2,
-                                         "Read the guide &rarr;", "Buying guide"))
+                                         "Read the guide &rarr;", "Buying guide",
+                                         gphoto_url(g, 600, 400), as_str((g.get("photo") or {}).get("alt"))))
         guides_block = ('<section class="home-block guides-block">'
                         '<div class="block-head"><h2>Buying Guides</h2>'
                         '<a class="block-head-link" href="/guides/">See all guides &rarr;</a></div>'
@@ -630,7 +654,14 @@ def build_homepage(categories: List[Dict[str, Any]], products_by_niche: Dict[str
         lead_href = _chref(L.get("category"))
         lead_imgs = [q for q in (_hp(x) for x in (L.get("images") or [])) if q][:6]
         tiles = []
+        _gby = {as_str(g.get("slug")): g for g in guides}
         for it in _hero_cfg.get("tiles") or []:
+            if it.get("guide"):
+                _gp = gphoto_url(_gby.get(as_str(it.get("guide"))), 600, 450)
+                if _gp and as_str(it.get("headline")):
+                    tiles.append((escape(f"/guides/{as_str(it.get('guide'))}/", quote=True), {"_photo": _gp, "name": as_str(it.get("headline"))},
+                                  _hx_np(as_str(it.get("headline"))), "yellow"))
+                continue
             if it.get("product"):
                 q = _hp(it.get("product"))
                 h = escape(f"/reviews/{as_str(it.get('product'))}/", quote=True) if q else ""
@@ -649,14 +680,17 @@ def build_homepage(categories: List[Dict[str, Any]], products_by_niche: Dict[str
                          f'<p>{escape(_hx_np(as_str(L.get("dek"))))}</p>'
                          f'<span class="hx-lead-cta">Shop the gift guides &rarr;</span></div></a>')
             tiles_html = "".join(
-                f'<a class="hx-tile hx-{escape(col, quote=True)}" href="{h}"><div class="hx-tile-art">'
-                f'<img src="{escape(_pimg(q), quote=True)}" alt="{escape(as_str(q.get("name")), quote=True)}" loading="lazy" />{home_price_chip(q)}</div>'
-                f'<h3>{escape(t)}</h3></a>' for h, q, t, col in tiles[:4])
+                (f'<a class="hx-tile hx-photo" href="{h}"><div class="hx-tile-art">'
+                 f'<img src="{escape(q["_photo"], quote=True)}" alt="" loading="lazy" /></div><h3>{escape(t)}</h3></a>')
+                if q.get("_photo") else
+                (f'<a class="hx-tile hx-{escape(col, quote=True)}" href="{h}"><div class="hx-tile-art">'
+                 f'<img src="{escape(_pimg(q), quote=True)}" alt="{escape(as_str(q.get("name")), quote=True)}" loading="lazy" />{home_price_chip(q)}</div>'
+                 f'<h3>{escape(t)}</h3></a>') for h, q, t, col in tiles[:4])
             rail_html2 = (f'<aside class="hx-rail"><div class="hx-rail-head"><p class="hx-rail-kicker">{escape(as_str(_hero_cfg.get("rail_title")) or "Best of the Best")}</p>'
                           f'<p class="hx-rail-sub">{escape(as_str(_hero_cfg.get("rail_sub")))}</p></div>'
                           f'<ul>{"".join(rail_items)}</ul>'
                           f'<a class="hx-rail-more" href="/best/">All categories &rarr;</a></aside>') if rail_items else ""
-            _asof = next((sale_price_bits(q).get("asof") for _, q, _, _ in tiles[:4] if sale_price_bits(q)), "")
+            _asof = next((sale_price_bits(q).get("asof") for _, q, _, _ in tiles[:4] if not q.get("_photo") and sale_price_bits(q)), "")
             asof_html = (f'<p class="hx-asof" title="{escape(AMAZON_PRICE_DISCLAIMER, quote=True)}">'
                          f'Prices are from Amazon, {_asof}, and may change. Hover a price for details.</p>') if _asof else ""
             featured_block = (f'<section class="hx">{rail_html2}<div class="hx-main">{lead_html}'
@@ -1622,7 +1656,8 @@ def load_guides() -> List[Dict[str, Any]]:
                 faqs.append([as_str(x[0]), as_str(x[1])])
         out.append({"slug": slug, "title": as_str(d.get("title")) or slug,
                     "description": as_str(d.get("description")), "niche": normalize_slug(d.get("niche")),
-                    "intro": as_str(d.get("intro")), "sections": d.get("sections") or [], "faqs": faqs})
+                    "intro": as_str(d.get("intro")), "sections": d.get("sections") or [], "faqs": faqs,
+                    "photo": d.get("photo") if isinstance(d.get("photo"), dict) else None})
     return out
 
 
@@ -2439,7 +2474,7 @@ def main():
             faq_html = build_faq_section_html([(q, a) for q, a in faqs])
             head_extra = build_guide_head_extra(g, site_url, site_name, faqs)
             html = render_guide_page(guide_template, g, site_name, site_tagline, related_cta, faq_html, head_extra,
-                                     body_override=gbody, hero_media=photo_trio_html(_rated(gprods)),
+                                     body_override=gbody, hero_media=(guide_photo_html(g.get("photo")) or photo_trio_html(_rated(gprods))),
                                      section_bar=build_section_bar(build_guide_toc_items(g, bool(faqs))),
                                      share_row=share_row_html(f"{site_url}{GUIDE_URL_BASE}/{gslug}/", f"{as_str(g.get('title'))} | {site_name}"))
             write_text(GUIDE_OUT / gslug / "index.html", html)
@@ -2451,7 +2486,8 @@ def main():
                 gd = gd[:147].rsplit(" ", 1)[0] + "..."
             items.append(photo_card_html(f"{GUIDE_URL_BASE}/{g['slug']}/", as_str(g.get("title")), gd,
                                          products_by_niche.get(as_str(g.get("niche")), []), i,
-                                         "Read the guide &rarr;", slug_to_display(as_str(g.get("niche")))))
+                                         "Read the guide &rarr;", slug_to_display(as_str(g.get("niche"))),
+                                         gphoto_url(g, 600, 400), as_str((g.get("photo") or {}).get("alt"))))
         idx_body = '<div class="photo-grid photo-grid-3 guides-index-grid">' + "".join(items) + "</div>"
         idx_desc = "In-depth buying guides from the " + site_name + " editorial team to help you choose the right product before you buy."
         idx_guide = {"slug": "", "title": "Buying Guides", "description": idx_desc,
