@@ -12,15 +12,15 @@
   ],
   "title_raw": "Apple iPad 11-inch: A16 chip, 11-inch Model, Liquid Retina Display, 128GB, Wi-Fi 6, 12MP Front/12MP Back Camera, Touch ID, All-Day Battery Life — Silver",
   "title_clean": "Apple iPad 11-inch: A16 chip",
-  "price_usd": 399.0,
-  "price_display": "$399.00",
-  "was_price_usd": 449.0,
-  "was_price_label": "List Price:",
-  "savings_percent": 11,
+  "price_usd": null,
+  "price_display": null,
+  "was_price_usd": null,
+  "was_price_label": null,
+  "savings_percent": null,
   "deal_badge": null,
   "deal_end": null,
   "has_offer": true,
-  "availability_type": "AVAILABLE_DATE",
-  "availability_message": "",
-  "fetched_at": "2026-12-01T19:55:19.308371+00:00"
+  "availability_type": "OUT_OF_STOCK",
+  "availability_message": "Currently unavailable.",
+  "fetched_at": "2026-12-01T19:58:31.769815+00:00"
 }

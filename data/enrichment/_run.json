@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T19:55:22.041581+00:00",
+  "fetched_at": "2026-12-01T19:58:34.651229+00:00",
   "requested": [
     "B09TQZP9CL",
     "B0BGVYQ8CC",
@@ -1281,7 +1281,7 @@
     },
     "B0DZ77D5HL": {
       "has_offer": true,
-      "availability_type": "AVAILABLE_DATE"
+      "availability_type": "OUT_OF_STOCK"
     },
     "B0DZ76BN5D": {
       "has_offer": true,
