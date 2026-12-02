@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01T19:58:34.650440+00:00",
+  "checked_at": "2026-12-02T00:20:52.274634+00:00",
   "results": [
     {
       "asin": "B0GR1JTFP8",
@@ -43,8 +43,8 @@
       "expected": "Lenovo ThinkPad X1 Carbon Gen 14",
       "title": "Lenovo 2026 ThinkPad X1 Carbon Gen 14 with Core Ultra 5 335, OLED Non-Touch | 512GB SSD, 32GB LPDDR5X-8533MT/s RAM, Intel Series 3 vPro Processor, 14\" 2.8K VRR 30-120Hz OLED, 3x Thunderbolt 4 -21V7006DUS",
       "has_offer": true,
-      "availability": "OUT_OF_STOCK",
-      "price": null
+      "availability": "AVAILABLE_DATE",
+      "price": "$1,899.00"
     },
     {
       "asin": "B0HF6JLFS2",
@@ -61,8 +61,8 @@
       "expected": "ASUS ROG Strix G16 (2025)",
       "title": "ASUS ROG Strix G16 (2025) Gaming Laptop, 16” FHD+ 16:10 165Hz/3ms, NVIDIA® GeForce RTX™ 5060, Intel® Core™ i7 Processor 14650HX, 16GB DDR5, 1TB Gen 4 SSD, Wi-Fi 7, Windows 11 Home, G615JMR-AS74",
       "has_offer": true,
-      "availability": "OUT_OF_STOCK",
-      "price": null
+      "availability": "IN_STOCK_SCARCE",
+      "price": "$1,481.00"
     },
     {
       "asin": "B0GRBR36RL",

@@ -12,15 +12,15 @@
   ],
   "title_raw": "Rabbit Air A3 SPA-1000N HEPA Air Purifier, Germ Defense, Black | Ultra Quiet, Wi-Fi Enabled, Wall Mountable, HEPA Air Purifier, for Home",
   "title_clean": "Rabbit Air A3 SPA-1000N HEPA Air Purifier",
-  "price_usd": 759.95,
-  "price_display": "$759.95",
+  "price_usd": null,
+  "price_display": null,
   "was_price_usd": null,
   "was_price_label": null,
   "savings_percent": null,
   "deal_badge": null,
   "deal_end": null,
   "has_offer": true,
-  "availability_type": "IN_STOCK",
-  "availability_message": "In Stock",
-  "fetched_at": "2026-12-01T19:58:31.729546+00:00"
+  "availability_type": "OUT_OF_STOCK",
+  "availability_message": "Currently unavailable.",
+  "fetched_at": "2026-12-02T00:20:49.398958+00:00"
 }

@@ -12,15 +12,15 @@
   ],
   "title_raw": "Lenovo 2026 ThinkPad X1 Carbon Gen 14 with Core Ultra 5 335, OLED Non-Touch | 512GB SSD, 32GB LPDDR5X-8533MT/s RAM, Intel Series 3 vPro Processor, 14\" 2.8K VRR 30-120Hz OLED, 3x Thunderbolt 4 -21V7006DUS",
   "title_clean": "Lenovo 2026 ThinkPad X1 Carbon Gen 14 with Core Ultra 5 335",
-  "price_usd": null,
-  "price_display": null,
-  "was_price_usd": null,
-  "was_price_label": null,
-  "savings_percent": null,
+  "price_usd": 1899.0,
+  "price_display": "$1,899.00",
+  "was_price_usd": 3219.0,
+  "was_price_label": "List Price:",
+  "savings_percent": 41,
   "deal_badge": null,
   "deal_end": null,
   "has_offer": true,
-  "availability_type": "OUT_OF_STOCK",
-  "availability_message": "Currently unavailable.",
-  "fetched_at": "2026-12-01T19:58:31.749502+00:00"
+  "availability_type": "AVAILABLE_DATE",
+  "availability_message": "",
+  "fetched_at": "2026-12-02T00:20:49.422305+00:00"
 }
