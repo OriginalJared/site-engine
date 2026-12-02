@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T00:20:52.274634+00:00",
+  "checked_at": "2026-12-02T07:59:59.370316+00:00",
   "results": [
     {
       "asin": "B0GR1JTFP8",
@@ -17,7 +17,7 @@
       "title": "Apple 2026 MacBook Air 15-inch Laptop with M5 chip: Built for AI, 15.3-inch Liquid Retina Display, 16GB Unified Memory, 512GB SSD, 12MP Center Stage Camera, Touch ID, Wi-Fi 7; Midnight",
       "has_offer": true,
       "availability": "IN_STOCK",
-      "price": "$1,399.00"
+      "price": "$1,299.00"
     },
     {
       "asin": "B0CHF298QR",
@@ -43,8 +43,8 @@
       "expected": "Lenovo ThinkPad X1 Carbon Gen 14",
       "title": "Lenovo 2026 ThinkPad X1 Carbon Gen 14 with Core Ultra 5 335, OLED Non-Touch | 512GB SSD, 32GB LPDDR5X-8533MT/s RAM, Intel Series 3 vPro Processor, 14\" 2.8K VRR 30-120Hz OLED, 3x Thunderbolt 4 -21V7006DUS",
       "has_offer": true,
-      "availability": "AVAILABLE_DATE",
-      "price": "$1,899.00"
+      "availability": "OUT_OF_STOCK",
+      "price": null
     },
     {
       "asin": "B0HF6JLFS2",
@@ -61,8 +61,8 @@
       "expected": "ASUS ROG Strix G16 (2025)",
       "title": "ASUS ROG Strix G16 (2025) Gaming Laptop, 16” FHD+ 16:10 165Hz/3ms, NVIDIA® GeForce RTX™ 5060, Intel® Core™ i7 Processor 14650HX, 16GB DDR5, 1TB Gen 4 SSD, Wi-Fi 7, Windows 11 Home, G615JMR-AS74",
       "has_offer": true,
-      "availability": "IN_STOCK_SCARCE",
-      "price": "$1,481.00"
+      "availability": "OUT_OF_STOCK",
+      "price": null
     },
     {
       "asin": "B0GRBR36RL",
@@ -115,7 +115,7 @@
       "expected": "Jasion EB5",
       "title": "Jasion EB5 Electric Bike for Adults 1000W Peak, 26\" Mountain Ebike 7-Speed | Removable Battery Commuting Electric Mountain Bike,Up to 40Miles,Front Fork Suspension Ebike",
       "has_offer": true,
-      "availability": "IN_STOCK",
+      "availability": "IN_STOCK_SCARCE",
       "price": "$299.99"
     },
     {
@@ -134,7 +134,7 @@
       "title": "Gotrax R1 20\" Folding Electric Bike with 40 Miles (Pedal-assist1) by 48V Battery, 20Mph Power by 350W, Weighs Only 45lbs, LCD Display & 5 Pedal-Assist Levels, Suitable for Leisure Riding&Commuting WHI",
       "has_offer": true,
       "availability": "IN_STOCK",
-      "price": "$560.99"
+      "price": "$659.99"
     },
     {
       "asin": "B0HF478B8L",

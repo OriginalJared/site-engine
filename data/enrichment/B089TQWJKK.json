@@ -12,15 +12,15 @@
   ],
   "title_raw": "Ninja Foodi Air Fryer, 8 Qt DualZone, 6-in-1, Grey, DZ201 | Air fry, roast, broil, bake, reheat, dehydrate, 2 independent baskets, Smart Finish, Match Cook",
   "title_clean": "Ninja Foodi Air Fryer, 8 Qt DualZone, 6-in-1, Grey, DZ201",
-  "price_usd": null,
-  "price_display": null,
+  "price_usd": 122.26,
+  "price_display": "$122.26",
   "was_price_usd": null,
   "was_price_label": null,
   "savings_percent": null,
   "deal_badge": null,
   "deal_end": null,
   "has_offer": true,
-  "availability_type": "OUT_OF_STOCK",
-  "availability_message": "Currently unavailable.",
-  "fetched_at": "2026-12-02T00:20:49.395029+00:00"
+  "availability_type": "IN_STOCK_SCARCE",
+  "availability_message": "Only 1 left in stock - order soon.",
+  "fetched_at": "2026-12-02T07:59:56.572483+00:00"
 }

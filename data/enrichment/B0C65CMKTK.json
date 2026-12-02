@@ -20,7 +20,7 @@
   "deal_badge": "Limited time deal",
   "deal_end": "2026-12-16T07:59:59Z",
   "has_offer": true,
-  "availability_type": "IN_STOCK_SCARCE",
-  "availability_message": "Only 7 left in stock - order soon.",
-  "fetched_at": "2026-12-02T00:20:49.413172+00:00"
+  "availability_type": "AVAILABLE_DATE",
+  "availability_message": "",
+  "fetched_at": "2026-12-02T07:59:56.588691+00:00"
 }
