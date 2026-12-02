@@ -480,6 +480,22 @@ def guide_photo_html(p: Any) -> str:
             f'<figcaption>Photo: <a href="{cu}" target="_blank" rel="nofollow noopener">{cr}</a></figcaption></figure>')
 
 
+
+def pin_save_html(slug: str, title: str) -> str:
+    """'Save this guide' block with the guide's Pinterest pin (made by make_pins.py) and a Pin It link."""
+    from urllib.parse import quote
+    if not (ROOT / "pins" / f"{slug}.jpg").exists():
+        return ""
+    base = get_site_url().rstrip("/")
+    page = f"{base}/guides/{slug}/"
+    media = f"{base}/pins/{slug}.jpg"
+    href = ("https://www.pinterest.com/pin/create/button/?url=" + quote(page, safe="")
+            + "&media=" + quote(media, safe="") + "&description=" + quote(title, safe=""))
+    return (f'<aside class="pin-save"><img src="/pins/{escape(slug, quote=True)}.jpg" alt="{escape(title, quote=True)}" '
+            f'width="1000" height="1500" loading="lazy" /><div class="pin-save-txt"><p class="pin-save-k">Save it for later</p>'
+            f'<h3>Pin this guide so it&rsquo;s there when you need it</h3>'
+            f'<a class="pin-save-btn" href="{escape(href, quote=True)}" target="_blank" rel="noopener nofollow">Save to Pinterest</a></div></aside>')
+
 def photo_card_html(href: str, title: str, desc: str, prods: List[Dict[str, Any]], i: int, cta: str = "", kicker: str = "", photo: str = "", photo_alt: str = "") -> str:
     tint = PASTELS[i % len(PASTELS)]
     trio = (f'<div class="pc-photo"><img src="{escape(photo, quote=True)}" alt="{escape(photo_alt, quote=True)}" loading="lazy" /></div>'
@@ -2470,6 +2486,7 @@ def main():
             _secs = guide_body_html(g.get("sections"))
             _cut = [m.end() for m in re.finditer(r'</section>', _secs)]
             gbody = (_secs[:_cut[0]] + picks_html + _secs[_cut[0]:]) if _cut else (picks_html + _secs)
+            gbody += pin_save_html(gslug, as_str(g.get("title")))
             faqs = g.get("faqs") or []
             faq_html = build_faq_section_html([(q, a) for q, a in faqs])
             head_extra = build_guide_head_extra(g, site_url, site_name, faqs)
