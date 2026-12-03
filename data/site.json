@@ -3,5 +3,16 @@
   "tagline": "Independent, research-driven product reviews.",
   "description": "Halcott Magazine is an independent product-review publication. Our editorial team researches and compares products across 30+ categories — tech, home, kitchen, and outdoor — analyzing specifications, expert consensus, and verified owner feedback so you can buy with confidence.",
   "url": "https://halcottmagazine.com",
-  "team": []
+  "team": [],
+  "home_band": {
+    "photo": "https://images.pexels.com/photos/10684691/pexels-photo-10684691.jpeg?auto=compress&cs=tinysrgb&w=1800&h=700&fit=crop",
+    "alt": "A cup of coffee beside a magazine on a wooden table",
+    "credit": "Sena",
+    "credit_url": "https://www.pexels.com/@sena-124841843/",
+    "kicker": "How we work",
+    "quote": "We read the fine print, so you don't have to.",
+    "sub": "Every pick is weighed against the specs, expert consensus and real owner feedback. No paid placements, ever.",
+    "cta": "See how we evaluate products",
+    "href": "/editorial-policy/"
+  }
 }
