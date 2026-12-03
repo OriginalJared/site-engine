@@ -12,15 +12,15 @@
   ],
   "title_raw": "Acer Chromebook Plus 514 Laptop with Google AI – 14\" WUXGA 1920 x 1080 IPS Touch Matte Display | Intel Core i3-1315U | 8GB LPDDR5 | 256GB SSD | Wi-Fi 7 | FHD Camera | Chrome OS | CB514-5HT-33RD",
   "title_clean": "Acer Chromebook Plus 514 Laptop with Google AI",
-  "price_usd": 504.59,
-  "price_display": "$504.59",
+  "price_usd": 549.0,
+  "price_display": "$549.00",
   "was_price_usd": 599.99,
   "was_price_label": "List Price:",
-  "savings_percent": 16,
+  "savings_percent": 8,
   "deal_badge": null,
   "deal_end": null,
   "has_offer": true,
-  "availability_type": "IN_STOCK",
-  "availability_message": "In Stock",
-  "fetched_at": "2026-12-02T07:59:56.606165+00:00"
+  "availability_type": "IN_STOCK_SCARCE",
+  "availability_message": "Only 5 left in stock - order soon.",
+  "fetched_at": "2026-12-03T12:36:32.774757+00:00"
 }

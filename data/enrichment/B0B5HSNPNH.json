@@ -12,15 +12,15 @@
   ],
   "title_raw": "Oral-B iO Series 9 Electric Toothbrush with 4 Brush Heads, Aqua Alabaster",
   "title_clean": "Oral-B iO Series 9 Electric Toothbrush with 4 Brush Heads",
-  "price_usd": 169.99,
-  "price_display": "$169.99",
+  "price_usd": 264.0,
+  "price_display": "$264.00",
   "was_price_usd": 329.99,
   "was_price_label": "List Price:",
-  "savings_percent": 48,
+  "savings_percent": 20,
   "deal_badge": null,
   "deal_end": null,
   "has_offer": true,
-  "availability_type": "LEADTIME",
-  "availability_message": "Usually ships within 2 to 5 weeks",
-  "fetched_at": "2026-12-02T07:59:56.590278+00:00"
+  "availability_type": "IN_STOCK_SCARCE",
+  "availability_message": "Only 3 left in stock - order soon.",
+  "fetched_at": "2026-12-03T12:36:32.763905+00:00"
 }

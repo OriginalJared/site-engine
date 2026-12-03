@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T07:59:59.370316+00:00",
+  "checked_at": "2026-12-03T12:36:35.948779+00:00",
   "results": [
     {
       "asin": "B0GR1JTFP8",
@@ -61,8 +61,8 @@
       "expected": "ASUS ROG Strix G16 (2025)",
       "title": "ASUS ROG Strix G16 (2025) Gaming Laptop, 16” FHD+ 16:10 165Hz/3ms, NVIDIA® GeForce RTX™ 5060, Intel® Core™ i7 Processor 14650HX, 16GB DDR5, 1TB Gen 4 SSD, Wi-Fi 7, Windows 11 Home, G615JMR-AS74",
       "has_offer": true,
-      "availability": "OUT_OF_STOCK",
-      "price": null
+      "availability": "IN_STOCK_SCARCE",
+      "price": "$1,457.87"
     },
     {
       "asin": "B0GRBR36RL",
@@ -70,8 +70,8 @@
       "expected": "Acer Chromebook Plus 514",
       "title": "Acer Chromebook Plus 514 Laptop with Google AI – 14\" WUXGA 1920 x 1080 IPS Touch Matte Display | Intel Core i3-1315U | 8GB LPDDR5 | 256GB SSD | Wi-Fi 7 | FHD Camera | Chrome OS | CB514-5HT-33RD",
       "has_offer": true,
-      "availability": "IN_STOCK",
-      "price": "$504.59"
+      "availability": "IN_STOCK_SCARCE",
+      "price": "$549.00"
     },
     {
       "asin": "B0G1S7C7J4",
@@ -89,7 +89,7 @@
       "title": "Lenovo Yoga 7i 2-in-1 Laptop 2026, 16\" 2K Touchscreen, Intel Ultra 5 322 | 46 TOPS NPU AI Laptop, 16GB LPDDR5X 1TB SSD, Win 11 Pro, Copilot+PC, WiFi 7, Backlit KB, Fingerprint, 360° Convertible Design",
       "has_offer": true,
       "availability": "IN_STOCK",
-      "price": "$1,126.69"
+      "price": "$1,126.68"
     },
     {
       "asin": "B0HJVBQ9H3",
@@ -115,7 +115,7 @@
       "expected": "Jasion EB5",
       "title": "Jasion EB5 Electric Bike for Adults 1000W Peak, 26\" Mountain Ebike 7-Speed | Removable Battery Commuting Electric Mountain Bike,Up to 40Miles,Front Fork Suspension Ebike",
       "has_offer": true,
-      "availability": "IN_STOCK_SCARCE",
+      "availability": "IN_STOCK",
       "price": "$299.99"
     },
     {
@@ -142,8 +142,8 @@
       "expected": "Jasion RetroVolt",
       "title": "Jasion RetroVolt Electric Bike, 70-Mile Range, 2000W Peak, Fat Tire | 48V 15Ah Removable Battery, 30MPH E bike, 5 Riding Modes, 7-Speed, Full Suspension, IPX6, for Commuters, Beaches, Weekends",
       "has_offer": true,
-      "availability": "IN_STOCK",
-      "price": "$522.49"
+      "availability": "LEADTIME",
+      "price": "$529.99"
     },
     {
       "asin": "B0GT6LP9BD",

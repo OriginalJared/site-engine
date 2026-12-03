@@ -1,14 +1,14 @@
 {
   "asin": "B0HJVBQ9H3",
-  "image": "https://m.media-amazon.com/images/I/41rNsnhDgkL._SL500_.jpg",
+  "image": "https://m.media-amazon.com/images/I/41s2E7oejjL._SL500_.jpg",
   "image_hi": null,
   "gallery": [
-    "https://m.media-amazon.com/images/I/41rNsnhDgkL._SL500_.jpg",
-    "https://m.media-amazon.com/images/I/41SGiXeJUWL._SL500_.jpg",
+    "https://m.media-amazon.com/images/I/41s2E7oejjL._SL500_.jpg",
     "https://m.media-amazon.com/images/I/41Bep3yKSrL._SL500_.jpg",
-    "https://m.media-amazon.com/images/I/41YYc-YySXL._SL500_.jpg",
-    "https://m.media-amazon.com/images/I/31UmUqUoPjL._SL500_.jpg",
-    "https://m.media-amazon.com/images/I/41qdBhoCBBL._SL500_.jpg"
+    "https://m.media-amazon.com/images/I/41SGiXeJUWL._SL500_.jpg",
+    "https://m.media-amazon.com/images/I/31O4DE0xPpL._SL500_.jpg",
+    "https://m.media-amazon.com/images/I/41D6DtbFpyL._SL500_.jpg",
+    "https://m.media-amazon.com/images/I/41YYc-YySXL._SL500_.jpg"
   ],
   "title_raw": "Lenovo IdeaPad Slim 3i • 15.6\" FHD Laptop with Microsoft Office Included • Intel CPU • 128GB PCle SSD • 1TB Cloud Storage • 2027 Edition • Windows 11",
   "title_clean": "Lenovo IdeaPad Slim 3i • 15.6\" FHD Laptop with Microsoft Office",
@@ -22,5 +22,5 @@
   "has_offer": true,
   "availability_type": "IN_STOCK",
   "availability_message": "In Stock",
-  "fetched_at": "2026-12-02T07:59:56.606845+00:00"
+  "fetched_at": "2026-12-03T12:36:32.775746+00:00"
 }
