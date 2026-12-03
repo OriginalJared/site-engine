@@ -1,0 +1,78 @@
+/* ===== Halcott homepage v2: the magazine look from the guides ===== */
+:root { --h2-ink:#141414; --h2-gold:#b8860b; --h2-cream:#f3efe4; --h2-muted:#6b6b6b; --h2-line:#e2ddd0;
+  --h2-serif:'Playfair Display', Georgia, 'Times New Roman', serif; }
+
+/* Serif headlines across the homepage (beats the site-wide !important heading rule) */
+.home-main h2, .home-main .dept-title, .home-main .hx-lead-txt h2, .home-main .feat-title, .home-main .dept-lead h3,
+.home-main .photo-card h3, .home-main .hb-quote {
+  font-family:var(--h2-serif) !important; letter-spacing:-.01em; }
+.home-main h2, .home-main .dept-title { font-weight:800 !important; }
+.home-main .photo-card h3, .home-main .dept-lead h3 { font-weight:700 !important; }
+
+/* Two dividers in a row (empty block between them) = one gap too many */
+.section-divider + .section-divider { display:none; }
+
+/* Kickers */
+.block-kicker { margin:0 0 4px; font-size:.76rem; font-weight:800; letter-spacing:.2em; text-transform:uppercase; color:var(--h2-gold); flex-basis:100%; }
+
+/* ---------- Buying guides: one cover story + five ---------- */
+.home-main .guides-editorial { background:none; padding:0; border-radius:0; }
+.guides-editorial .block-head { flex-wrap:wrap; border-bottom:2px solid var(--h2-ink); padding-bottom:12px; }
+.guides-editorial .block-head h2 { font-size:clamp(1.9rem,3.2vw,2.6rem); color:var(--h2-ink); }
+.guides-editorial .block-sub { margin:14px 0 22px; font-family:var(--h2-serif); font-style:italic; font-size:1.1rem; color:#3d3a33; }
+.guides-editorial .photo-grid-3 { gap:22px; }
+.guides-editorial .photo-card { background:#fff; border:1px solid var(--h2-line); border-radius:4px; box-shadow:none; }
+.guides-editorial .photo-card:hover { box-shadow:0 14px 30px rgba(30,24,10,.12); }
+.guides-editorial .pc-media { padding:0; background:none; }
+.guides-editorial .pc-photo { aspect-ratio:3/2; overflow:hidden; border-radius:0; }
+.guides-editorial .pc-photo img { width:100%; height:100%; object-fit:cover; display:block; transition:transform .5s ease; }
+.guides-editorial .photo-card:hover .pc-photo img { transform:scale(1.04); }
+.guides-editorial .pc-kicker { color:var(--h2-gold); }
+.guides-editorial .photo-card h3 { font-size:1.28rem; line-height:1.2; color:var(--h2-ink); }
+/* The first guide is the cover story */
+.guides-editorial .photo-grid-3 > .photo-card:first-child { grid-column:span 2; grid-row:span 2; position:relative; min-height:470px; border:none; }
+.guides-editorial .photo-grid-3 > .photo-card:first-child .pc-media { position:absolute; inset:0; }
+.guides-editorial .photo-grid-3 > .photo-card:first-child .pc-photo { aspect-ratio:auto; height:100%; }
+.guides-editorial .photo-grid-3 > .photo-card:first-child::after { content:""; position:absolute; inset:0;
+  background:linear-gradient(180deg, rgba(15,12,6,0) 35%, rgba(15,12,6,.88) 100%); pointer-events:none; }
+.guides-editorial .photo-grid-3 > .photo-card:first-child .pc-body { position:relative; z-index:1; flex:1; justify-content:flex-end; padding:28px 30px; background:none; }
+.guides-editorial .photo-grid-3 > .photo-card:first-child .pc-kicker { color:#f0cf6b; }
+.guides-editorial .photo-grid-3 > .photo-card:first-child h3 { font-size:clamp(1.8rem,2.8vw,2.5rem); font-weight:800 !important; line-height:1.08; color:#fff; }
+.guides-editorial .photo-grid-3 > .photo-card:first-child p { color:rgba(255,255,255,.86); font-size:1rem; max-width:560px; }
+.guides-editorial .photo-grid-3 > .photo-card:first-child .pc-cta { color:#fff; margin-top:4px; }
+
+/* ---------- Photo band with pull quote ---------- */
+.home-band { position:relative; margin:46px 0 10px; border-radius:4px; overflow:hidden; min-height:340px; display:flex; align-items:flex-end; }
+.home-band > img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:0; }
+.home-band::before { content:""; position:absolute; inset:0; z-index:1;
+  background:linear-gradient(90deg, rgba(15,12,6,.9) 0%, rgba(15,12,6,.66) 45%, rgba(15,12,6,.1) 100%); }
+.home-band .hb-inner { position:relative; z-index:2; padding:42px 44px 38px; max-width:640px; }
+.hb-kicker { margin:0 0 10px; font-size:.76rem; font-weight:800; letter-spacing:.2em; text-transform:uppercase; color:#f0cf6b; }
+.hb-quote { margin:0 0 12px; font-size:clamp(1.8rem,3.2vw,2.7rem); font-weight:700; font-style:italic; line-height:1.12; color:#fff; }
+.hb-sub { margin:0 0 18px; color:rgba(255,255,255,.84); font-size:1rem; line-height:1.55; }
+.hb-cta { display:inline-block; padding:11px 18px; border-radius:999px; background:#fff; color:var(--h2-ink); font-weight:800; text-decoration:none; font-size:.95rem; }
+.hb-cta:hover { background:#f0cf6b; }
+.home-band .hb-credit { position:absolute; z-index:2; right:12px; bottom:10px; font-size:.7rem; color:rgba(255,255,255,.7); background:rgba(0,0,0,.4); padding:3px 7px; border-radius:4px; }
+.hb-credit a { color:inherit; }
+
+/* ---------- Category sections: numbered, magazine rules ---------- */
+.niche-listings { counter-reset:dept; }
+.niche-listings .dept { counter-increment:dept; }
+.niche-listings .dept-title { display:flex; flex-direction:column; align-items:flex-start; gap:2px; font-size:clamp(1.8rem,2.8vw,2.4rem); }
+.niche-listings .dept-title::before { content:"No. " counter(dept, decimal-leading-zero); width:auto; height:auto; background:none; border:none;
+  font-family:var(--h2-serif); font-style:italic; font-weight:600; font-size:1rem; letter-spacing:.02em; text-transform:none; color:var(--h2-gold); }
+.niche-listings .dept-lead h3 { font-size:1.75rem; line-height:1.15; }
+
+/* ---------- Gift guides + standards ---------- */
+.home-main .team-section h2 { font-size:clamp(1.8rem,2.8vw,2.3rem); }
+
+@media (max-width:1000px) {
+  .guides-editorial .photo-grid-3 > .photo-card:first-child { grid-column:1 / -1; grid-row:auto; min-height:400px; }
+}
+@media (max-width:640px) {
+  .guides-editorial .photo-grid-3 > .photo-card:first-child { min-height:360px; }
+  .home-band { min-height:380px; margin-left:-8px; margin-right:-8px; }
+  .home-band::before { background:linear-gradient(180deg, rgba(15,12,6,.2) 0%, rgba(15,12,6,.92) 70%); }
+  .home-band .hb-inner { padding:26px 20px 30px; }
+  .home-band .hb-credit { top:10px; bottom:auto; }
+}
