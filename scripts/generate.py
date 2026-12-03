@@ -497,6 +497,20 @@ def pin_save_html(slug: str, title: str) -> str:
             f'<h3>Pin this guide so it&rsquo;s there when you need it</h3>'
             f'<a class="pin-save-btn" href="{escape(href, quote=True)}" target="_blank" rel="noopener nofollow">Save to Pinterest</a></div></aside>')
 
+def build_home_photo_band(site: Dict[str, Any]) -> str:
+    """Full-width photo band with a short pull quote (data/site.json "home_band")."""
+    b = site.get("home_band") or {}
+    u = as_str(b.get("photo"))
+    if not u:
+        return ""
+    return (f'<section class="home-band"><img src="{escape(u, quote=True)}" alt="{escape(as_str(b.get("alt")), quote=True)}" loading="lazy" />'
+            f'<div class="hb-inner"><p class="hb-kicker">{escape(as_str(b.get("kicker")))}</p>'
+            f'<p class="hb-quote">{escape(as_str(b.get("quote")))}</p>'
+            f'<p class="hb-sub">{escape(as_str(b.get("sub")))}</p>'
+            + (f'<a class="hb-cta" href="{escape(as_str(b.get("href")), quote=True)}">{escape(as_str(b.get("cta")))} &rarr;</a>' if b.get("href") else "")
+            + f'</div><span class="hb-credit">Photo: <a href="{escape(as_str(b.get("credit_url")), quote=True)}" target="_blank" rel="nofollow noopener">{escape(as_str(b.get("credit")))}</a></span></section>')
+
+
 def photo_card_html(href: str, title: str, desc: str, prods: List[Dict[str, Any]], i: int, cta: str = "", kicker: str = "", photo: str = "", photo_alt: str = "") -> str:
     tint = PASTELS[i % len(PASTELS)]
     trio = (f'<div class="pc-photo"><img src="{escape(photo, quote=True)}" alt="{escape(photo_alt, quote=True)}" loading="lazy" /></div>'
@@ -590,9 +604,9 @@ def build_homepage(categories: List[Dict[str, Any]], products_by_niche: Dict[str
             cards.append(photo_card_html(f"/guides/{gslug}/", gtitle, gdesc,
                                          products_by_niche.get(as_str(g.get("niche")), []), len(cards) + 2,
                                          "Read the guide &rarr;", "Buying guide",
-                                         gphoto_url(g, 600, 400), as_str((g.get("photo") or {}).get("alt"))))
-        guides_block = ('<section class="home-block guides-block">'
-                        '<div class="block-head"><h2>Buying Guides</h2>'
+                                         gphoto_url(g, 1200, 800) if not cards else gphoto_url(g, 600, 400), as_str((g.get("photo") or {}).get("alt"))))
+        guides_block = ('<section class="home-block guides-block guides-editorial">'
+                        '<div class="block-head"><p class="block-kicker">Read before you buy</p><h2>Buying Guides</h2>'
                         '<a class="block-head-link" href="/guides/">See all guides &rarr;</a></div>'
                         '<p class="block-sub">What actually matters before you buy &mdash; no jargon, no fluff.</p>'
                         '<div class="photo-grid photo-grid-3">' + "".join(cards) + '</div></section>')
@@ -906,7 +920,12 @@ def build_homepage(categories: List[Dict[str, Any]], products_by_niche: Dict[str
         team_parts.append(f'<p class="team-bio">{escape(_b)}</p>')
         team_parts.append('</div>')
     team_parts.append('</div>')
+    try:
+        _site_cfg = json.loads((DATA_DIR / "site.json").read_text(encoding="utf-8"))
+    except Exception:
+        _site_cfg = {}
     return {
+        "PHOTO_BAND": build_home_photo_band(_site_cfg),
         "CATEGORY_NAV": category_nav,
         "FEATURED_BLOCK": featured_block,
         "GIFT_BLOCK": gift_block,
