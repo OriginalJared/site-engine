@@ -29,6 +29,7 @@ CATEGORY_TEMPLATE = TEMPLATES_DIR / "category.html"
 PRODUCT_TEMPLATE = TEMPLATES_DIR / "product.html"
 INDEX_TEMPLATE = TEMPLATES_DIR / "index.html"
 GUIDE_TEMPLATE = TEMPLATES_DIR / "guide.html"
+GUIDE_V2_TEMPLATE = TEMPLATES_DIR / "guide-v2.html"
 
 SITEMAP_XML = ROOT / "sitemap.xml"
 ROBOTS_TXT = ROOT / "robots.txt"
@@ -1673,7 +1674,8 @@ def load_guides() -> List[Dict[str, Any]]:
         out.append({"slug": slug, "title": as_str(d.get("title")) or slug,
                     "description": as_str(d.get("description")), "niche": normalize_slug(d.get("niche")),
                     "intro": as_str(d.get("intro")), "sections": d.get("sections") or [], "faqs": faqs,
-                    "photo": d.get("photo") if isinstance(d.get("photo"), dict) else None})
+                    "photo": d.get("photo") if isinstance(d.get("photo"), dict) else None,
+                    "media": d.get("media") if isinstance(d.get("media"), list) else []})
     return out
 
 
@@ -1880,6 +1882,48 @@ def inject_newsletter(html: str, variant: str, source: str) -> str:
     if _m:
         return html[:_m.start()] + box + NEWSLETTER_JS + html[_m.start():]
     return html.replace('<footer class="site-footer">', box + NEWSLETTER_JS + '\n    <footer class="site-footer">', 1)
+
+
+# ---------- Guide layout v2 (preview) ----------
+def g2_media_html(m: Dict[str, Any]) -> str:
+    """One in-article media block: a Pexels photo, an SVG figure from data/figures, or a pull quote."""
+    kind = as_str(m.get("type"))
+    cap = as_str(m.get("caption"))
+    if kind == "photo" and as_str(m.get("url")).startswith("https://images.pexels.com/"):
+        url = as_str(m.get("url")).split("?", 1)[0] + "?auto=compress&cs=tinysrgb&w=1400&h=700&fit=crop"
+        credit = (f'<span class="g2-credit">Photo: <a href="{escape(as_str(m.get("credit_url")), quote=True)}" target="_blank" rel="nofollow noopener">'
+                  f'{escape(as_str(m.get("credit")))}</a></span>') if m.get("credit") else ""
+        return (f'<figure class="g2-photo"><div class="g2-photo-frame"><img src="{escape(url, quote=True)}" alt="{escape(as_str(m.get("alt")), quote=True)}" '
+                f'loading="lazy" width="1400" height="700" />{credit}</div>' + (f'<figcaption>{escape(cap)}</figcaption>' if cap else "") + '</figure>')
+    if kind == "figure":
+        fp = ROOT / "data" / "figures" / f"{as_str(m.get('name'))}.svg"
+        if fp.exists():
+            return f'<figure class="g2-fig">{fp.read_text(encoding="utf-8")}' + (f'<figcaption>{escape(cap)}</figcaption>' if cap else "") + '</figure>'
+    if kind == "quote" and as_str(m.get("text")):
+        return f'<blockquote class="g2-quote"><p>{escape(as_str(m.get("text")))}</p></blockquote>'
+    return ""
+
+
+def g2_insert_media(secs_html: str, media: List[Dict[str, Any]]) -> str:
+    """Place media blocks at the end of section N ("after": N, 0-based); -1 puts them before the first section."""
+    ends = [m.start() for m in re.finditer(r'</section>', secs_html)]
+    inserts = []
+    for m in media or []:
+        try:
+            i = int(m.get("after", 0))
+        except (TypeError, ValueError):
+            continue
+        block = g2_media_html(m)
+        if not block:
+            continue
+        if i < 0:
+            first = secs_html.find('<section')
+            inserts.append((first if first >= 0 else 0, block))
+        elif i < len(ends):
+            inserts.append((ends[i], block))
+    for pos, block in sorted(inserts, key=lambda x: x[0], reverse=True):
+        secs_html = secs_html[:pos] + block + secs_html[pos:]
+    return secs_html
 
 
 def render_guide_page(template: str, guide: Dict[str, Any], site_name: str, site_tagline: str,
@@ -2496,6 +2540,47 @@ def main():
                                      share_row=share_row_html(f"{site_url}{GUIDE_URL_BASE}/{gslug}/", f"{as_str(g.get('title'))} | {site_name}"))
             write_text(GUIDE_OUT / gslug / "index.html", html)
             guide_urls.append(f"{site_url}{GUIDE_URL_BASE}/{gslug}/")
+            if GUIDE_V2_TEMPLATE.exists():   # magazine layout v2
+                _s2 = g2_insert_media(_secs, g.get("media") or [])
+                _n = [0]
+                def _numh(m):
+                    _n[0] += 1
+                    return f'<h2><span class="g2-num">{_n[0]:02d}</span>'
+                _s2 = re.sub(r'<h2>', _numh, _s2)
+                _c2 = [m.end() for m in re.finditer(r'</section>', _s2)]
+                _at2 = _c2[0] if _c2 else 0
+                b2 = _s2[:_at2] + picks_html + _s2[_at2:]
+                b2 += pin_save_html(gslug, as_str(g.get("title")))
+                _toc = "".join('<li><a href="#' + escape(sid, quote=True) + '">' + re.sub(r'<[^>]+>', '', re.sub(r'<span class="g2-num">\d+</span>', '', h2t)) + '</a></li>'
+                               for sid, h2t in re.findall(r'<section class="guide-section" id="([^"]+)"><h2>(.*?)</h2>', _s2))
+                if gprods:
+                    _toc = _toc.replace('</li>', '</li><li><a href="#our-picks">Our picks</a></li>', 1)
+                if faqs:
+                    _toc += '<li><a href="#faq">FAQ</a></li>'
+                _title = as_str(g.get("title"))
+                _head, _, _dek = _title.partition(":")
+                _words = len(re.sub(r"<[^>]+>", " ", b2).split()) + len(as_str(g.get("intro")).split())
+                _hp = gphoto_url(g, 1800, 788)
+                _ph = g.get("photo") or {}
+                _hero_photo = (f'<figure class="g2-hero-photo"><img src="{escape(_hp, quote=True)}" alt="{escape(as_str(_ph.get("alt")), quote=True)}" '
+                               f'width="1800" height="788" fetchpriority="high" /><figcaption>Photo: <a href="{escape(as_str(_ph.get("credit_url")), quote=True)}" '
+                               f'target="_blank" rel="nofollow noopener">{escape(as_str(_ph.get("credit")))}</a></figcaption></figure>') if _hp else ""
+                if not _hero_photo:
+                    _trio = photo_trio_html(_rated(gprods))
+                    _hero_photo = f'<div class="g2-hero-photo g2-hero-trio">{_trio}</div>' if _trio else ""
+                tpl2 = read_text_optional(GUIDE_V2_TEMPLATE, "")
+                h2 = render_guide_page(tpl2, g, site_name, site_tagline, related_cta, faq_html, head_extra, body_override=b2,
+                                       section_bar=build_section_bar(build_guide_toc_items(g, bool(faqs))),
+                                       share_row=share_row_html(f"{site_url}{GUIDE_URL_BASE}/{gslug}/", f"{_title} | {site_name}"))
+                _niche_name = hub[1] if hub else slug_to_display(as_str(g.get("niche")))
+                h2 = (h2.replace("{{G2_KICKER}}", "Buying guide")
+                        .replace("{{G2_SUBKICKER}}", escape(_niche_name))
+                        .replace("{{G2_READ}}", str(max(3, round(_words / 230))))
+                        .replace("{{G2_HEADLINE}}", escape(_head.strip()))
+                        .replace("{{G2_DEK}}", f'<p class="g2-dek">{escape(_dek.strip())}</p>' if _dek.strip() else (f'<p class="g2-dek">{escape(as_str(g.get("description")))}</p>' if g.get("description") else ""))
+                        .replace("{{G2_HERO_PHOTO}}", _hero_photo)
+                        .replace("{{G2_TOC}}", _toc))
+                write_text(GUIDE_OUT / gslug / "index.html", h2)
         items = []
         for i, g in enumerate(guides):
             gd = as_str(g.get("description"))
