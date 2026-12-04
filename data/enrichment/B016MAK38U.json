@@ -12,15 +12,15 @@
   ],
   "title_raw": "Redragon K552 Mechanical Keyboard, LED Gaming Keyboard with Red Switches | 87-Key TKL Compact, Anti-Ghosting, Metal Frame for PC Gaming & Typing, Beginner-Friendly, Redragon Classic Gaming Keyboard",
   "title_clean": "Redragon K552 Mechanical Keyboard",
-  "price_usd": 36.99,
-  "price_display": "$36.99",
+  "price_usd": null,
+  "price_display": null,
   "was_price_usd": null,
   "was_price_label": null,
   "savings_percent": null,
   "deal_badge": null,
   "deal_end": null,
   "has_offer": true,
-  "availability_type": "IN_STOCK",
-  "availability_message": "In Stock",
-  "fetched_at": "2026-12-03T13:42:21.409294+00:00"
+  "availability_type": "OUT_OF_STOCK",
+  "availability_message": "Currently unavailable.",
+  "fetched_at": "2026-12-04T19:03:04.785780+00:00"
 }

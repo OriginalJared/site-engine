@@ -15,12 +15,12 @@
   "price_usd": 72.9,
   "price_display": "$72.90",
   "was_price_usd": 96.9,
-  "was_price_label": "Bundle Was Price:",
+  "was_price_label": "Bundle Typical Price:",
   "savings_percent": 25,
   "deal_badge": null,
   "deal_end": null,
   "has_offer": true,
   "availability_type": "IN_STOCK",
   "availability_message": "In Stock",
-  "fetched_at": "2026-12-03T13:42:21.380667+00:00"
+  "fetched_at": "2026-12-04T19:03:04.762181+00:00"
 }

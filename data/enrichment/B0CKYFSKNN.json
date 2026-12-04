@@ -12,15 +12,15 @@
   ],
   "title_raw": "VIOFO A229 Pro 4K HDR Dash Cam Front and Rear, Dual STARVIS 2 Sensors | 4K Front and 2K Rear, IMX678 & IMX675 sensors, 5GHz Wi-Fi, GPS, Voice Control, Buffered 24H Parking Mode, Night Vision 2.0",
   "title_clean": "VIOFO A229 Pro 4K HDR Dash Cam Front and Rear",
-  "price_usd": null,
-  "price_display": null,
-  "was_price_usd": null,
-  "was_price_label": null,
-  "savings_percent": null,
+  "price_usd": 279.99,
+  "price_display": "$279.99",
+  "was_price_usd": 329.99,
+  "was_price_label": "List Price:",
+  "savings_percent": 15,
   "deal_badge": null,
   "deal_end": null,
   "has_offer": true,
-  "availability_type": "OUT_OF_STOCK",
-  "availability_message": "Currently unavailable.",
-  "fetched_at": "2026-12-03T13:42:21.388107+00:00"
+  "availability_type": "IN_STOCK",
+  "availability_message": "In Stock",
+  "fetched_at": "2026-12-04T19:03:04.768540+00:00"
 }

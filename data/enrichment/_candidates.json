@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T13:42:24.197084+00:00",
+  "checked_at": "2026-12-04T19:03:07.753168+00:00",
   "results": [
     {
       "asin": "B0GR1JTFP8",
@@ -8,7 +8,7 @@
       "title": "Apple 2026 MacBook Air 13-inch Laptop with M5 chip: Built for AI, 13.6-inch Liquid Retina Display, 16GB Unified Memory, 512GB SSD, 12MP Center Stage Camera, Touch ID, Wi-Fi 7; Midnight",
       "has_offer": true,
       "availability": "IN_STOCK",
-      "price": "$1,149.00"
+      "price": "$1,049.00"
     },
     {
       "asin": "B0GR114BV7",
@@ -17,7 +17,7 @@
       "title": "Apple 2026 MacBook Air 15-inch Laptop with M5 chip: Built for AI, 15.3-inch Liquid Retina Display, 16GB Unified Memory, 512GB SSD, 12MP Center Stage Camera, Touch ID, Wi-Fi 7; Midnight",
       "has_offer": true,
       "availability": "IN_STOCK",
-      "price": "$1,299.00"
+      "price": "$1,199.00"
     },
     {
       "asin": "B0CHF298QR",
@@ -62,7 +62,7 @@
       "title": "ASUS ROG Strix G16 (2025) Gaming Laptop, 16” FHD+ 16:10 165Hz/3ms, NVIDIA® GeForce RTX™ 5060, Intel® Core™ i7 Processor 14650HX, 16GB DDR5, 1TB Gen 4 SSD, Wi-Fi 7, Windows 11 Home, G615JMR-AS74",
       "has_offer": true,
       "availability": "IN_STOCK_SCARCE",
-      "price": "$1,457.87"
+      "price": "$1,477.99"
     },
     {
       "asin": "B0GRBR36RL",
@@ -89,7 +89,7 @@
       "title": "Lenovo Yoga 7i 2-in-1 Laptop 2026, 16\" 2K Touchscreen, Intel Ultra 5 322 | 46 TOPS NPU AI Laptop, 16GB LPDDR5X 1TB SSD, Win 11 Pro, Copilot+PC, WiFi 7, Backlit KB, Fingerprint, 360° Convertible Design",
       "has_offer": true,
       "availability": "IN_STOCK",
-      "price": "$1,126.68"
+      "price": "$2,059.99"
     },
     {
       "asin": "B0HJVBQ9H3",
@@ -142,8 +142,8 @@
       "expected": "Jasion RetroVolt",
       "title": "Jasion RetroVolt Electric Bike, 70-Mile Range, 2000W Peak, Fat Tire | 48V 15Ah Removable Battery, 30MPH E bike, 5 Riding Modes, 7-Speed, Full Suspension, IPX6, for Commuters, Beaches, Weekends",
       "has_offer": true,
-      "availability": "LEADTIME",
-      "price": "$529.99"
+      "availability": "IN_STOCK",
+      "price": "$535.99"
     },
     {
       "asin": "B0GT6LP9BD",
@@ -151,7 +151,7 @@
       "expected": "Jasion EB5 MAX (fat tire)",
       "title": "Jasion EB5 MAX Electric Bike for Adults 2000W Peak Motor, 48V 15Ah Battery | 720Wh Battery Electric Mountain Bike, 26'' x 4'' Fat Tire Ebike, 28+MPH Speed, Cruise Control, Fenders, Rear Rack",
       "has_offer": true,
-      "availability": "IN_STOCK",
+      "availability": "IN_STOCK_SCARCE",
       "price": "$699.99"
     }
   ]

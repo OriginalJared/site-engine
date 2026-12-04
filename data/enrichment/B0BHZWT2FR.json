@@ -12,15 +12,15 @@
   ],
   "title_raw": "Amazon Fire HD 10 tablet, built for relaxation, 10.1\" vibrant Full HD screen, octa-core processor, 3 GB RAM, 64 GB, Lilac",
   "title_clean": "Amazon Fire HD 10 tablet",
-  "price_usd": null,
-  "price_display": null,
-  "was_price_usd": null,
-  "was_price_label": null,
-  "savings_percent": null,
+  "price_usd": 79.99,
+  "price_display": "$79.99",
+  "was_price_usd": 179.99,
+  "was_price_label": "Typical price:",
+  "savings_percent": 56,
   "deal_badge": null,
   "deal_end": null,
   "has_offer": true,
-  "availability_type": "OUT_OF_STOCK",
-  "availability_message": "Currently unavailable.",
-  "fetched_at": "2026-12-03T13:42:21.434752+00:00"
+  "availability_type": "UNAVAILABLE",
+  "availability_message": "Temporarily out of stock.",
+  "fetched_at": "2026-12-04T19:03:04.806188+00:00"
 }
