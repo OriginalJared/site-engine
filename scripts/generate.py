@@ -1433,6 +1433,12 @@ def alternatives_html(p: Dict[str, Any], pool: List[Dict[str, Any]], limit: int 
     return '<div class="alt-grid">' + "".join(cards) + '</div>' if cards else ""
 
 
+def review_is_indexable(p: Dict[str, Any]) -> bool:
+    """Dec 2026: short template reviews are kept live for visitors but hidden from Google until
+    they're rewritten in depth. Mark a rewritten review with "full_review": true in its product data."""
+    return bool(p.get("full_review"))
+
+
 def render_product_page(template: str, p: Dict[str, Any]) -> str:
     name = as_str(p.get("name"))
     brand = as_str(p.get("brand"))
@@ -1478,7 +1484,7 @@ def render_product_page(template: str, p: Dict[str, Any]) -> str:
         .replace("{{REVIEWER_BIO}}", escape(reviewer_bio))
         .replace("{{SITE_NAME}}", escape(site_name))
         .replace("{{SITE_TAGLINE}}", escape(site_tagline))
-        .replace("{{HEAD_EXTRA}}", as_str(p.get("head_extra")))
+        .replace("{{HEAD_EXTRA}}", ("" if review_is_indexable(p) else '<meta name="robots" content="noindex, follow" />\n') + as_str(p.get("head_extra")))
         .replace("{{COVER_TILE}}", product_gallery_html(p))
         .replace("{{BUY_LABEL}}", buy_label_html(p))
         .replace("{{REVIEW_FIGURE}}", review_figure_html(p))
@@ -2440,7 +2446,10 @@ def main():
         # Sub-pages only earn a spot in Google if they're a real, narrower list (5+ picks, fewer than the hub).
         _is_hub = cslug == niche
         _hub_n = len(products_by_niche.get(niche, []))
-        if not _is_hub and not explicit_slugs and (real_count < 5 or real_count >= _hub_n):
+        # Dec 2026: auto-generated variants ("budget-x", "x-for-y", "best-x") mostly reshuffle the hub's
+        # picks, so Google treats them as near-duplicates. Keep them live for visitors, but noindex them and
+        # leave them out of the sitemap. Only hubs and hand-curated collections are offered to Google.
+        if not _is_hub and not explicit_slugs:
             is_thin = True
         if is_thin:
             thin_slugs.add(cslug)
@@ -2722,6 +2731,8 @@ def main():
             continue
         urls.append(f"{site_url}/best/{cslug}/")
     for p in products:
+        if not review_is_indexable(p):
+            continue
         pslug = as_str(p.get("slug"))
         urls.append(f"{site_url}/reviews/{pslug}/")
     urls.extend(guide_urls)
