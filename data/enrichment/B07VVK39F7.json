@@ -4,11 +4,11 @@
   "image_hi": null,
   "gallery": [
     "https://m.media-amazon.com/images/I/419EDCYNm+L._SL500_.jpg",
-    "https://m.media-amazon.com/images/I/41y++Gnsj6L._SL500_.jpg",
-    "https://m.media-amazon.com/images/I/515cd2VB7CL._SL500_.jpg",
-    "https://m.media-amazon.com/images/I/5172c2+JwZL._SL500_.jpg",
-    "https://m.media-amazon.com/images/I/51jlnTkdkmL._SL500_.jpg",
-    "https://m.media-amazon.com/images/I/51MYuhfP+NL._SL500_.jpg"
+    "https://m.media-amazon.com/images/I/410EV0MHNTL._SL500_.jpg",
+    "https://m.media-amazon.com/images/I/41C5Mz23F5L._SL500_.jpg",
+    "https://m.media-amazon.com/images/I/51JC4bXZLFL._SL500_.jpg",
+    "https://m.media-amazon.com/images/I/41krW8JN75L._SL500_.jpg",
+    "https://m.media-amazon.com/images/I/51b8C+QTvbL._SL500_.jpg"
   ],
   "title_raw": "Levoit Air Purifier for Home Pets Hair Allergens in Bedroom Quiet Purifiers | Quiet HEPA Sleep Mode, Remove 99.97% Dust Pollen Smoke Pet Odor, AHAM VERIFIDE, Core300-P, Up to 1073 ft², White",
   "title_clean": "Levoit Air Purifier for Home Pets Hair Allergens in Bedroom Quiet",
@@ -17,10 +17,10 @@
   "was_price_usd": 99.99,
   "was_price_label": "List Price:",
   "savings_percent": 15,
-  "deal_badge": null,
-  "deal_end": null,
+  "deal_badge": "Limited time deal",
+  "deal_end": "2026-12-31T07:59:59Z",
   "has_offer": true,
   "availability_type": "IN_STOCK",
   "availability_message": "In Stock",
-  "fetched_at": "2026-12-04T19:03:04.756615+00:00"
+  "fetched_at": "2026-12-18T16:14:37.763250+00:00"
 }

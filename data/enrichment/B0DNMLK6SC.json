@@ -1,9 +1,9 @@
 {
   "asin": "B0DNMLK6SC",
-  "image": "https://m.media-amazon.com/images/I/411ywOUf7eL._SL500_.jpg",
+  "image": "https://m.media-amazon.com/images/I/51daP2PQo1L._SL500_.jpg",
   "image_hi": null,
   "gallery": [
-    "https://m.media-amazon.com/images/I/411ywOUf7eL._SL500_.jpg",
+    "https://m.media-amazon.com/images/I/51daP2PQo1L._SL500_.jpg",
     "https://m.media-amazon.com/images/I/51h2+bu39ML._SL500_.jpg",
     "https://m.media-amazon.com/images/I/512vSssS9FL._SL500_.jpg",
     "https://m.media-amazon.com/images/I/41BpMGkjvCL._SL500_.jpg",
@@ -12,15 +12,15 @@
   ],
   "title_raw": "Bitvae ADA Accepted Electric Toothbrush, 60-Day Battery Travel Toothbrush | Adults and Kids, 5 Modes, 8 Heads, Travel Case & Holder, Rechargeable Power, Smart Timer, IPX7 Waterproof, Shadow Black",
   "title_clean": "Bitvae ADA Accepted Electric Toothbrush",
-  "price_usd": 16.99,
-  "price_display": "$16.99",
-  "was_price_usd": 24.99,
-  "was_price_label": "List Price:",
-  "savings_percent": 32,
+  "price_usd": 9.99,
+  "price_display": "$9.99",
+  "was_price_usd": 14.99,
+  "was_price_label": "Typical price:",
+  "savings_percent": 33,
   "deal_badge": null,
   "deal_end": null,
   "has_offer": true,
-  "availability_type": "PREORDER",
-  "availability_message": "This item will be released on February 1, 2027.",
-  "fetched_at": "2026-12-04T19:03:04.774324+00:00"
+  "availability_type": "IN_STOCK",
+  "availability_message": "In Stock",
+  "fetched_at": "2026-12-18T16:14:37.784896+00:00"
 }

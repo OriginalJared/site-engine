@@ -12,15 +12,15 @@
   ],
   "title_raw": "Napoleon P500RSIBPSS-3 Prestige 500 RSIB Propane Gas Grill, sq. in + Infrared Side and Rear Burner, Stainless Steel",
   "title_clean": "Napoleon P500RSIBPSS-3 Prestige 500 RSIB Propane Gas Grill",
-  "price_usd": null,
-  "price_display": null,
+  "price_usd": 1879.0,
+  "price_display": "$1,879.00",
   "was_price_usd": null,
   "was_price_label": null,
   "savings_percent": null,
   "deal_badge": null,
   "deal_end": null,
   "has_offer": true,
-  "availability_type": "OUT_OF_STOCK",
-  "availability_message": "Currently unavailable.",
-  "fetched_at": "2026-12-04T19:03:04.790579+00:00"
+  "availability_type": "IN_STOCK",
+  "availability_message": "In Stock",
+  "fetched_at": "2026-12-18T16:14:37.801565+00:00"
 }

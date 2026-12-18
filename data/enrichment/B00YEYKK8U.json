@@ -10,17 +10,17 @@
     "https://m.media-amazon.com/images/I/51UDTSpkGBL._SL500_.jpg",
     "https://m.media-amazon.com/images/I/51H5bENtndL._SL500_.jpg"
   ],
-  "title_raw": "OXO Brew 9-Cup Drip Coffee Maker – Programmable Machine, Stainless Steel | Stainless Steel, Single Serve Or Full Carafe Option, SCA Certified Home Brewer, Temperature Controlled, Rainmaker Shower Head",
+  "title_raw": "OXO Brew 9-Cup Drip Coffee Maker – Programmable Machine, Stainless Steel | OXO Brew 9-Cup Coffee Maker, Programmable Stainless Steel Machine, Single Serve or Full Carafe, SCA Certified",
   "title_clean": "OXO Brew 9-Cup Drip Coffee Maker",
-  "price_usd": null,
-  "price_display": null,
+  "price_usd": 249.95,
+  "price_display": "$249.95",
   "was_price_usd": null,
   "was_price_label": null,
   "savings_percent": null,
   "deal_badge": null,
   "deal_end": null,
   "has_offer": true,
-  "availability_type": "OUT_OF_STOCK",
-  "availability_message": "Currently unavailable.",
-  "fetched_at": "2026-12-04T19:03:04.765842+00:00"
+  "availability_type": "AVAILABLE_DATE",
+  "availability_message": "",
+  "fetched_at": "2026-12-18T16:14:37.776259+00:00"
 }

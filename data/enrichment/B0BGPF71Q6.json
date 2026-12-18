@@ -4,23 +4,23 @@
   "image_hi": null,
   "gallery": [
     "https://m.media-amazon.com/images/I/510mgrRPPIL._SL500_.jpg",
-    "https://m.media-amazon.com/images/I/51njwf+-o-L._SL500_.jpg",
+    "https://m.media-amazon.com/images/I/51XYMXfMlJL._SL500_.jpg",
     "https://m.media-amazon.com/images/I/51t8f9kYTfL._SL500_.jpg",
     "https://m.media-amazon.com/images/I/515cTRFsX2L._SL500_.jpg",
-    "https://m.media-amazon.com/images/I/51KCslKiIeL._SL500_.jpg",
-    "https://m.media-amazon.com/images/I/51sT6jK8czL._SL500_.jpg"
+    "https://m.media-amazon.com/images/I/51nuKELie7L._SL500_.jpg",
+    "https://m.media-amazon.com/images/I/51JAP6432qL._SL500_.jpg"
   ],
   "title_raw": "LEVOIT Smart Air Purifier for Home Large Room up to 1875 Ft² Vital 200S-P | For Quiet Bedroom at 27dB, AHAM VERIFIDE, Air Quality Monitor, HEPA Sleep Mode for Allergies, Pet Hair and dander, White",
   "title_clean": "LEVOIT Smart Air Purifier for Home Large Room up to 1875 Ft² Vital",
-  "price_usd": 189.99,
-  "price_display": "$189.99",
-  "was_price_usd": null,
-  "was_price_label": null,
-  "savings_percent": null,
-  "deal_badge": null,
-  "deal_end": null,
+  "price_usd": 159.99,
+  "price_display": "$159.99",
+  "was_price_usd": 189.99,
+  "was_price_label": "List Price:",
+  "savings_percent": 16,
+  "deal_badge": "Limited time deal",
+  "deal_end": "2026-12-30T07:59:59Z",
   "has_offer": true,
   "availability_type": "IN_STOCK",
   "availability_message": "In Stock",
-  "fetched_at": "2026-12-04T19:03:04.756945+00:00"
+  "fetched_at": "2026-12-18T16:14:37.763552+00:00"
 }

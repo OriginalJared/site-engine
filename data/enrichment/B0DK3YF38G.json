@@ -10,17 +10,17 @@
     "https://m.media-amazon.com/images/I/51VZNcwjs6L._SL500_.jpg",
     "https://m.media-amazon.com/images/I/31bn-W6hVVL._SL500_.jpg"
   ],
-  "title_raw": "Apple iPad mini (A17 Pro): Apple Intelligence, 8.3-inch Liquid Retina Display, 128GB, Wi-Fi 6E, 12MP Front/12MP Back Camera, Touch ID, All-Day Battery Life — Blue",
-  "title_clean": "Apple iPad mini (A17 Pro): Apple Intelligence",
-  "price_usd": null,
-  "price_display": null,
+  "title_raw": "Apple iPad mini (A17 Pro) 8.3-inch Liquid Retina Display — Blue | 128GB, Apple Intelligence, Wi-Fi 6E, 12MP Front/12MP Back Camera, Touch ID, All-Day Battery Life",
+  "title_clean": "Apple iPad mini (A17 Pro) 8.3-inch Liquid Retina Display",
+  "price_usd": 599.0,
+  "price_display": "$599.00",
   "was_price_usd": null,
   "was_price_label": null,
   "savings_percent": null,
   "deal_badge": null,
   "deal_end": null,
   "has_offer": true,
-  "availability_type": "OUT_OF_STOCK",
-  "availability_message": "Currently unavailable.",
-  "fetched_at": "2026-12-04T19:03:04.807121+00:00"
+  "availability_type": "AVAILABLE_DATE",
+  "availability_message": "",
+  "fetched_at": "2026-12-18T16:14:37.848425+00:00"
 }

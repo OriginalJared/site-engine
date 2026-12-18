@@ -12,15 +12,15 @@
   ],
   "title_raw": "ASUS ROG Zephyrus G14 5080 Gaming Laptop, AMD Ryzen AI 9 HX 370, 32GB/2TB | 14.0\" 120Hz OLED 3K Display, GeForce RTX 5080 16GB GDDR7, RGB Backlit Keyboard, VR Ready, Bluetooth 5.4, Webcam, Win 11 Pro",
   "title_clean": "ASUS ROG Zephyrus G14 5080 Gaming Laptop",
-  "price_usd": 3399.99,
-  "price_display": "$3,399.99",
+  "price_usd": null,
+  "price_display": null,
   "was_price_usd": null,
   "was_price_label": null,
   "savings_percent": null,
   "deal_badge": null,
   "deal_end": null,
   "has_offer": true,
-  "availability_type": "IN_STOCK",
-  "availability_message": "In Stock",
-  "fetched_at": "2026-12-04T19:03:04.781371+00:00"
+  "availability_type": "OUT_OF_STOCK",
+  "availability_message": "Currently unavailable.",
+  "fetched_at": "2026-12-18T16:14:37.792155+00:00"
 }

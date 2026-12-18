@@ -10,8 +10,8 @@
     "https://m.media-amazon.com/images/I/51aXAEOVk+L._SL500_.jpg",
     "https://m.media-amazon.com/images/I/31Gs7mVSv8L._SL500_.jpg"
   ],
-  "title_raw": "Microsoft Surface Laptop 7, 13.8\" Touchscreen, Snapdragon X Plus, 16GB/1TB | 2K+ 120Hz, AI Copilot+ PC, > Intel i7-1355U, 20-Hr Long Battery Life, 1080p IR Webcam, Wi-Fi 7, Backlit, Windows 11, Black",
-  "title_clean": "Microsoft Surface Laptop 7",
+  "title_raw": "Microsoft Surface Laptop 7 (13.8\" Touchscreen 2K+ 120Hz, Snapdragon X Plus (> Intel Ultra 7 165U), 16GB DDR5, 1TB SSD), AI Copilot+ PC, 20-Hr Long Battery Life, IR Webcam, Wi-Fi 7, Windows 11 Home",
+  "title_clean": "Microsoft Surface Laptop 7 (13.8\" Touchscreen 2K+ 120Hz",
   "price_usd": 1299.99,
   "price_display": "$1,299.99",
   "was_price_usd": null,
@@ -22,5 +22,5 @@
   "has_offer": true,
   "availability_type": "IN_STOCK",
   "availability_message": "In Stock",
-  "fetched_at": "2026-12-04T19:03:04.781813+00:00"
+  "fetched_at": "2026-12-18T16:14:37.792584+00:00"
 }

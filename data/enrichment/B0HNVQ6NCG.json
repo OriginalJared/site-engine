@@ -1,19 +1,19 @@
 {
   "asin": "B0HNVQ6NCG",
-  "image": "https://m.media-amazon.com/images/I/51ATnnF6vHL._SL500_.jpg",
+  "image": "https://m.media-amazon.com/images/I/51YMeQogJnL._SL500_.jpg",
   "image_hi": null,
   "gallery": [
-    "https://m.media-amazon.com/images/I/51ATnnF6vHL._SL500_.jpg",
+    "https://m.media-amazon.com/images/I/51YMeQogJnL._SL500_.jpg",
     "https://m.media-amazon.com/images/I/51Z-ZENmhAL._SL500_.jpg",
     "https://m.media-amazon.com/images/I/51Xvc15vATL._SL500_.jpg",
     "https://m.media-amazon.com/images/I/51fL9vzmSgL._SL500_.jpg",
     "https://m.media-amazon.com/images/I/51hMk24Kx+L._SL500_.jpg",
     "https://m.media-amazon.com/images/I/51q-MH8iboL._SL500_.jpg"
   ],
-  "title_raw": "Lenovo Yoga 7i 2-in-1 Laptop 2026, 16\" 2K Touchscreen, Intel Ultra 5 322 | 46 TOPS NPU AI Laptop, 16GB LPDDR5X 1TB SSD, Win 11 Pro, Copilot+PC, WiFi 7, Backlit KB, Fingerprint, 360° Convertible Design",
+  "title_raw": "Lenovo Yoga 7i 2-in-1 Laptop 2026, 16\" 2K Touchscreen, Intel Ultra 5 322 | 46 Tops NPU AI Laptop, 16GB LPDDR5X 1TB SSD, Win 11 Pro, Copilot+PC, WiFi 7, Backlit KB, Fingerprint, 360° Convertible Design",
   "title_clean": "Lenovo Yoga 7i 2-in-1 Laptop 2026",
-  "price_usd": 2059.99,
-  "price_display": "$2,059.99",
+  "price_usd": 1999.99,
+  "price_display": "$1,999.99",
   "was_price_usd": null,
   "was_price_label": null,
   "savings_percent": null,
@@ -22,5 +22,5 @@
   "has_offer": true,
   "availability_type": "IN_STOCK",
   "availability_message": "In Stock",
-  "fetched_at": "2026-12-04T19:03:04.782013+00:00"
+  "fetched_at": "2026-12-18T16:14:37.792783+00:00"
 }

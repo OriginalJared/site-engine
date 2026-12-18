@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T19:03:07.754044+00:00",
+  "fetched_at": "2026-12-18T16:14:40.494879+00:00",
   "requested": [
     "B09TQZP9CL",
     "B0BGVYQ8CC",
@@ -321,11 +321,11 @@
     },
     "B09Q62HDPX": {
       "has_offer": true,
-      "availability_type": "OUT_OF_STOCK"
+      "availability_type": "IN_STOCK_SCARCE"
     },
     "B089TQWJKK": {
       "has_offer": true,
-      "availability_type": "OUT_OF_STOCK"
+      "availability_type": "IN_STOCK"
     },
     "B0936FGLQS": {
       "has_offer": true,
@@ -349,7 +349,7 @@
     },
     "B07FDJMC9Q": {
       "has_offer": true,
-      "availability_type": "OUT_OF_STOCK"
+      "availability_type": "IN_STOCK"
     },
     "B01N5UPTZS": {
       "has_offer": true,
@@ -357,7 +357,7 @@
     },
     "B08QKTXT1N": {
       "has_offer": true,
-      "availability_type": "IN_STOCK"
+      "availability_type": "IN_STOCK_SCARCE"
     },
     "B07R6TZMZL": {
       "has_offer": true,
@@ -397,7 +397,7 @@
     },
     "B096NB7TNY": {
       "has_offer": true,
-      "availability_type": "OUT_OF_STOCK"
+      "availability_type": "AVAILABLE_DATE"
     },
     "B09BJN3CX4": {
       "has_offer": true,
@@ -429,7 +429,7 @@
     },
     "B09RTRBNY3": {
       "has_offer": true,
-      "availability_type": "AVAILABLE_DATE"
+      "availability_type": "IN_STOCK_SCARCE"
     },
     "B08Z355Q31": {
       "has_offer": true,
@@ -455,10 +455,6 @@
       "has_offer": true,
       "availability_type": "OUT_OF_STOCK"
     },
-    "B0FJF3P5GV": {
-      "has_offer": true,
-      "availability_type": "IN_STOCK"
-    },
     "B09TD77SG2": {
       "has_offer": true,
       "availability_type": "IN_STOCK"
@@ -481,23 +477,23 @@
     },
     "B099TJGJ91": {
       "has_offer": true,
-      "availability_type": "IN_STOCK_SCARCE"
+      "availability_type": "IN_STOCK"
     },
     "B0CY6S748H": {
       "has_offer": true,
-      "availability_type": "IN_STOCK_SCARCE"
+      "availability_type": "IN_STOCK"
     },
     "B07DD7ZJ6X": {
       "has_offer": true,
       "availability_type": "IN_STOCK_SCARCE"
     },
-    "B0CW1YJVSZ": {
+    "B0C29CL98P": {
       "has_offer": true,
       "availability_type": "IN_STOCK"
     },
-    "B0CTP191Z3": {
+    "B0CW1YJVSZ": {
       "has_offer": true,
-      "availability_type": "IN_STOCK_SCARCE"
+      "availability_type": "AVAILABLE_DATE"
     },
     "B0CVL1K7DX": {
       "has_offer": true,
@@ -525,11 +521,11 @@
     },
     "B0DK586NTR": {
       "has_offer": true,
-      "availability_type": "OUT_OF_STOCK"
+      "availability_type": "IN_STOCK"
     },
     "B085SC16LF": {
       "has_offer": true,
-      "availability_type": "IN_STOCK"
+      "availability_type": "IN_STOCK_SCARCE"
     },
     "B07BK5HYBR": {
       "has_offer": true,
@@ -537,11 +533,11 @@
     },
     "B00YEYKK8U": {
       "has_offer": true,
-      "availability_type": "OUT_OF_STOCK"
+      "availability_type": "AVAILABLE_DATE"
     },
     "B095HZYNFM": {
       "has_offer": true,
-      "availability_type": "OUT_OF_STOCK"
+      "availability_type": "IN_STOCK_SCARCE"
     },
     "B0047BIWSK": {
       "has_offer": true,
@@ -549,7 +545,7 @@
     },
     "B0GXX8KQY7": {
       "has_offer": true,
-      "availability_type": "IN_STOCK_SCARCE"
+      "availability_type": "IN_STOCK"
     },
     "B0CKJCJCDM": {
       "has_offer": true,
@@ -557,7 +553,11 @@
     },
     "B09P2RKRWX": {
       "has_offer": true,
-      "availability_type": "OUT_OF_STOCK"
+      "availability_type": "IN_STOCK_SCARCE"
+    },
+    "B0B5JMNGNQ": {
+      "has_offer": true,
+      "availability_type": "IN_STOCK_SCARCE"
     },
     "B0954PQDM8": {
       "has_offer": true,
@@ -565,7 +565,7 @@
     },
     "B09YS9N7H2": {
       "has_offer": true,
-      "availability_type": "IN_STOCK"
+      "availability_type": "IN_STOCK_SCARCE"
     },
     "B0BCZPNZ3D": {
       "has_offer": true,
@@ -581,7 +581,7 @@
     },
     "B07SMJJTL7": {
       "has_offer": true,
-      "availability_type": "IN_STOCK_SCARCE"
+      "availability_type": "OUT_OF_STOCK"
     },
     "B0DDM46B9R": {
       "has_offer": true,
@@ -597,11 +597,11 @@
     },
     "B08CVN4CVD": {
       "has_offer": true,
-      "availability_type": "IN_STOCK"
+      "availability_type": "OUT_OF_STOCK"
     },
     "B0DD7X4LTC": {
       "has_offer": true,
-      "availability_type": "IN_STOCK"
+      "availability_type": "OUT_OF_STOCK"
     },
     "B0FXWYWM8L": {
       "has_offer": true,
@@ -613,7 +613,7 @@
     },
     "B0BPJL4KPY": {
       "has_offer": true,
-      "availability_type": "IN_STOCK_SCARCE"
+      "availability_type": "IN_STOCK"
     },
     "B0HH18FFDY": {
       "has_offer": true,
@@ -637,7 +637,7 @@
     },
     "B0GT6LP9BD": {
       "has_offer": true,
-      "availability_type": "IN_STOCK_SCARCE"
+      "availability_type": "IN_STOCK"
     },
     "B0GVL2N9HF": {
       "has_offer": true,
@@ -669,19 +669,19 @@
     },
     "B003UKM9CO": {
       "has_offer": true,
-      "availability_type": "IN_STOCK"
+      "availability_type": "OUT_OF_STOCK"
     },
     "B0D1DQ7BH9": {
       "has_offer": true,
-      "availability_type": "IN_STOCK"
+      "availability_type": "OUT_OF_STOCK"
     },
     "B0B5HSNPNH": {
       "has_offer": true,
-      "availability_type": "AVAILABLE_DATE"
+      "availability_type": "IN_STOCK"
     },
     "B09LD8T445": {
       "has_offer": true,
-      "availability_type": "IN_STOCK"
+      "availability_type": "IN_STOCK_SCARCE"
     },
     "B08YCVJKXV": {
       "has_offer": true,
@@ -701,7 +701,7 @@
     },
     "B0DNMLK6SC": {
       "has_offer": true,
-      "availability_type": "PREORDER"
+      "availability_type": "IN_STOCK"
     },
     "B0CJWTL482": {
       "has_offer": true,
@@ -725,7 +725,7 @@
     },
     "B073ZGWN12": {
       "has_offer": true,
-      "availability_type": "IN_STOCK"
+      "availability_type": "IN_STOCK_SCARCE"
     },
     "B0BBYNPV33": {
       "has_offer": true,
@@ -741,7 +741,7 @@
     },
     "B0DBHTL3CN": {
       "has_offer": true,
-      "availability_type": "IN_STOCK_SCARCE"
+      "availability_type": "IN_STOCK"
     },
     "B0F452YBW1": {
       "has_offer": true,
@@ -749,7 +749,7 @@
     },
     "B09NBWL8J5": {
       "has_offer": true,
-      "availability_type": "AVAILABLE_DATE"
+      "availability_type": "IN_STOCK"
     },
     "B0D4RF55QK": {
       "has_offer": true,
@@ -765,7 +765,7 @@
     },
     "B09C13PZX7": {
       "has_offer": true,
-      "availability_type": "AVAILABLE_DATE"
+      "availability_type": "IN_STOCK"
     },
     "B07CMS5Q6P": {
       "has_offer": true,
@@ -809,7 +809,11 @@
     },
     "B0B6GLQJMV": {
       "has_offer": true,
-      "availability_type": "OUT_OF_STOCK"
+      "availability_type": "IN_STOCK_SCARCE"
+    },
+    "B0F189FV7K": {
+      "has_offer": true,
+      "availability_type": "IN_STOCK"
     },
     "B0C2JRFKKX": {
       "has_offer": true,
@@ -833,11 +837,11 @@
     },
     "B0HFT7M5GP": {
       "has_offer": true,
-      "availability_type": "OUT_OF_STOCK"
+      "availability_type": "IN_STOCK"
     },
     "B0HF6JLFS2": {
       "has_offer": true,
-      "availability_type": "IN_STOCK"
+      "availability_type": "OUT_OF_STOCK"
     },
     "B0GRBR36RL": {
       "has_offer": true,
@@ -881,7 +885,7 @@
     },
     "B0GLK66B85": {
       "has_offer": true,
-      "availability_type": "OUT_OF_STOCK"
+      "availability_type": "LEADTIME"
     },
     "B0CV27LZD4": {
       "has_offer": true,
@@ -899,13 +903,13 @@
       "has_offer": true,
       "availability_type": "IN_STOCK"
     },
-    "B09J72K6SM": {
+    "B0CBWH8VPN": {
       "has_offer": true,
       "availability_type": "IN_STOCK"
     },
     "B09LK1P1RD": {
       "has_offer": true,
-      "availability_type": "IN_STOCK_SCARCE"
+      "availability_type": "IN_STOCK"
     },
     "B0D83TJ5RB": {
       "has_offer": true,
@@ -925,7 +929,7 @@
     },
     "B016MAK38U": {
       "has_offer": true,
-      "availability_type": "OUT_OF_STOCK"
+      "availability_type": "IN_STOCK"
     },
     "B0B88T5RDY": {
       "has_offer": true,
@@ -937,7 +941,7 @@
     },
     "B0BCQS55N6": {
       "has_offer": true,
-      "availability_type": "OUT_OF_STOCK"
+      "availability_type": "IN_STOCK_SCARCE"
     },
     "B09D8THD92": {
       "has_offer": true,
@@ -969,7 +973,7 @@
     },
     "B006H1QYBA": {
       "has_offer": true,
-      "availability_type": "LEADTIME"
+      "availability_type": "IN_STOCK"
     },
     "B0B3RL6YFG": {
       "has_offer": true,
@@ -1013,11 +1017,11 @@
     },
     "B01BKL3IWY": {
       "has_offer": true,
-      "availability_type": "IN_STOCK"
+      "availability_type": "IN_STOCK_SCARCE"
     },
     "B07M6VTWZJ": {
       "has_offer": true,
-      "availability_type": "OUT_OF_STOCK"
+      "availability_type": "IN_STOCK"
     },
     "B0DQLSBYG3": {
       "has_offer": true,
@@ -1033,7 +1037,7 @@
     },
     "B0GQLYR8FB": {
       "has_offer": true,
-      "availability_type": "OUT_OF_STOCK"
+      "availability_type": "IN_STOCK_SCARCE"
     },
     "B00DYN0438": {
       "has_offer": true,
@@ -1049,11 +1053,11 @@
     },
     "B0CCZ1L489": {
       "has_offer": true,
-      "availability_type": "IN_STOCK"
+      "availability_type": "IN_STOCK_SCARCE"
     },
     "B0DGJC52FP": {
       "has_offer": true,
-      "availability_type": "IN_STOCK"
+      "availability_type": "OUT_OF_STOCK"
     },
     "B0C3KWT5V6": {
       "has_offer": true,
@@ -1065,7 +1069,7 @@
     },
     "B0CT9XTKKM": {
       "has_offer": true,
-      "availability_type": "IN_STOCK"
+      "availability_type": "AVAILABLE_DATE"
     },
     "B0C8PR4W22": {
       "has_offer": true,
@@ -1097,7 +1101,7 @@
     },
     "B0D14FMFZD": {
       "has_offer": true,
-      "availability_type": "OUT_OF_STOCK"
+      "availability_type": "IN_STOCK_SCARCE"
     },
     "B0CRCVKNHR": {
       "has_offer": true,
@@ -1105,7 +1109,7 @@
     },
     "B0B8MXPRDB": {
       "has_offer": true,
-      "availability_type": "IN_STOCK"
+      "availability_type": "AVAILABLE_DATE"
     },
     "B0HP9LC58M": {
       "has_offer": true,
@@ -1113,7 +1117,7 @@
     },
     "B0BDR8THMJ": {
       "has_offer": true,
-      "availability_type": "IN_STOCK_SCARCE"
+      "availability_type": "IN_STOCK"
     },
     "B08ZSN4KCW": {
       "has_offer": true,
@@ -1130,6 +1134,10 @@
     "B0BGVGDB72": {
       "has_offer": true,
       "availability_type": "IN_STOCK"
+    },
+    "B0C87Q4R51": {
+      "has_offer": true,
+      "availability_type": "IN_STOCK_SCARCE"
     },
     "B0BCWNQPQ7": {
       "has_offer": true,
@@ -1149,11 +1157,11 @@
     },
     "B0D81675BQ": {
       "has_offer": true,
-      "availability_type": "IN_STOCK_SCARCE"
+      "availability_type": "IN_STOCK"
     },
     "B0CPLP422K": {
       "has_offer": true,
-      "availability_type": "OUT_OF_STOCK"
+      "availability_type": "IN_STOCK_SCARCE"
     },
     "B0DBT9KTFY": {
       "has_offer": true,
@@ -1165,7 +1173,7 @@
     },
     "B0DR89FBBJ": {
       "has_offer": true,
-      "availability_type": "IN_STOCK_SCARCE"
+      "availability_type": "OUT_OF_STOCK"
     },
     "B09T4YZGQR": {
       "has_offer": true,
@@ -1189,7 +1197,7 @@
     },
     "B0C6XQ1WXJ": {
       "has_offer": true,
-      "availability_type": "OUT_OF_STOCK"
+      "availability_type": "AVAILABLE_DATE"
     },
     "B0CWS9V158": {
       "has_offer": true,
@@ -1209,11 +1217,11 @@
     },
     "B0DGHQ2QH6": {
       "has_offer": true,
-      "availability_type": "OUT_OF_STOCK"
+      "availability_type": "IN_STOCK_SCARCE"
     },
     "B0D1YL9TRK": {
       "has_offer": true,
-      "availability_type": "OUT_OF_STOCK"
+      "availability_type": "IN_STOCK_SCARCE"
     },
     "B0CDC6H66Y": {
       "has_offer": true,
@@ -1221,7 +1229,7 @@
     },
     "B0D91268TH": {
       "has_offer": true,
-      "availability_type": "IN_STOCK_SCARCE"
+      "availability_type": "AVAILABLE_DATE"
     },
     "B0DGJ2NM9S": {
       "has_offer": true,
@@ -1241,7 +1249,7 @@
     },
     "B0CHN2F11G": {
       "has_offer": true,
-      "availability_type": "IN_STOCK"
+      "availability_type": "IN_STOCK_SCARCE"
     },
     "B08B3X9CKH": {
       "has_offer": true,
@@ -1281,7 +1289,7 @@
     },
     "B0DZ77D5HL": {
       "has_offer": true,
-      "availability_type": "OUT_OF_STOCK"
+      "availability_type": "IN_STOCK_SCARCE"
     },
     "B0DZ76BN5D": {
       "has_offer": true,
@@ -1297,7 +1305,7 @@
     },
     "B0BHZWT2FR": {
       "has_offer": true,
-      "availability_type": "UNAVAILABLE"
+      "availability_type": "OUT_OF_STOCK"
     },
     "B0CLF2DNMV": {
       "has_offer": true,
@@ -1309,19 +1317,15 @@
     },
     "B0BL8WSCH3": {
       "has_offer": true,
-      "availability_type": "AVAILABLE_DATE"
+      "availability_type": "OUT_OF_STOCK"
     },
     "B0DK3YF38G": {
       "has_offer": true,
-      "availability_type": "OUT_OF_STOCK"
+      "availability_type": "AVAILABLE_DATE"
     },
     "B0C4TLFZSZ": {
       "has_offer": true,
       "availability_type": "IN_STOCK_SCARCE"
-    },
-    "B0CHWRXH8B": {
-      "has_offer": true,
-      "availability_type": "IN_STOCK"
     },
     "B0CD2FSRDD": {
       "has_offer": true,

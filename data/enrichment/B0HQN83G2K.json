@@ -1,9 +1,9 @@
 {
   "asin": "B0HQN83G2K",
-  "image": "https://m.media-amazon.com/images/I/41tAg0eHPaL._SL500_.jpg",
+  "image": "https://m.media-amazon.com/images/I/41G0+eGZCPL._SL500_.jpg",
   "image_hi": null,
   "gallery": [
-    "https://m.media-amazon.com/images/I/41tAg0eHPaL._SL500_.jpg",
+    "https://m.media-amazon.com/images/I/41G0+eGZCPL._SL500_.jpg",
     "https://m.media-amazon.com/images/I/41ulqsF5oJL._SL500_.jpg",
     "https://m.media-amazon.com/images/I/51a5FEqcVCL._SL500_.jpg",
     "https://m.media-amazon.com/images/I/51pqd7tHzlL._SL500_.jpg",
@@ -22,5 +22,5 @@
   "has_offer": true,
   "availability_type": "IN_STOCK",
   "availability_message": "In Stock",
-  "fetched_at": "2026-12-04T19:03:04.780879+00:00"
+  "fetched_at": "2026-12-18T16:14:37.791674+00:00"
 }

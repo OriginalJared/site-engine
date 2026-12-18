@@ -1,26 +1,26 @@
 {
   "asin": "B0HF478B8L",
-  "image": "https://m.media-amazon.com/images/I/51UqygzAvlL._SL500_.jpg",
+  "image": "https://m.media-amazon.com/images/I/51sifKugWgL._SL500_.jpg",
   "image_hi": null,
   "gallery": [
-    "https://m.media-amazon.com/images/I/51UqygzAvlL._SL500_.jpg",
-    "https://m.media-amazon.com/images/I/511Ing-rnBL._SL500_.jpg",
-    "https://m.media-amazon.com/images/I/516-jCUgOSL._SL500_.jpg",
-    "https://m.media-amazon.com/images/I/51TwdqXhCTL._SL500_.jpg",
-    "https://m.media-amazon.com/images/I/51II3xMxbJL._SL500_.jpg",
-    "https://m.media-amazon.com/images/I/51L77sQzstL._SL500_.jpg"
+    "https://m.media-amazon.com/images/I/51sifKugWgL._SL500_.jpg",
+    "https://m.media-amazon.com/images/I/51NE0OZ6wqL._SL500_.jpg",
+    "https://m.media-amazon.com/images/I/51zluGpQnpL._SL500_.jpg",
+    "https://m.media-amazon.com/images/I/515q9I50IUL._SL500_.jpg",
+    "https://m.media-amazon.com/images/I/51qkz60AeCL._SL500_.jpg",
+    "https://m.media-amazon.com/images/I/51AMc6w-CQL._SL500_.jpg"
   ],
-  "title_raw": "Jasion RetroVolt Electric Bike, 70-Mile Range, 2000W Peak, Fat Tire | 48V 15Ah Removable Battery, 30MPH E bike, 5 Riding Modes, 7-Speed, Full Suspension, IPX6, for Commuters, Beaches, Weekends",
+  "title_raw": "Jasion RetroVolt Electric Bike, 70-Mile Range, 2500W Peak, Fat Tire | 48V 15Ah Removable Battery, 35MPH E Bike, 5 Riding Modes, 7-Speed, Full Suspension, IPX6, for Commuters, Beaches, Weekends",
   "title_clean": "Jasion RetroVolt Electric Bike",
-  "price_usd": 535.99,
-  "price_display": "$535.99",
-  "was_price_usd": null,
-  "was_price_label": null,
-  "savings_percent": null,
+  "price_usd": 399.99,
+  "price_display": "$399.99",
+  "was_price_usd": 529.99,
+  "was_price_label": "Typical price:",
+  "savings_percent": 25,
   "deal_badge": null,
   "deal_end": null,
   "has_offer": true,
   "availability_type": "IN_STOCK",
   "availability_message": "In stock",
-  "fetched_at": "2026-12-04T19:03:04.770341+00:00"
+  "fetched_at": "2026-12-18T16:14:37.780936+00:00"
 }

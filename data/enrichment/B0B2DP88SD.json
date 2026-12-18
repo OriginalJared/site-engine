@@ -4,23 +4,23 @@
   "image_hi": null,
   "gallery": [
     "https://m.media-amazon.com/images/I/41OIkZ+MM4L._SL500_.jpg",
-    "https://m.media-amazon.com/images/I/516g3qrCCdL._SL500_.jpg",
-    "https://m.media-amazon.com/images/I/51N0iB9AQ2L._SL500_.jpg",
-    "https://m.media-amazon.com/images/I/51aTBMwfEZL._SL500_.jpg",
-    "https://m.media-amazon.com/images/I/41OtATxdKqL._SL500_.jpg",
-    "https://m.media-amazon.com/images/I/41k1d7SYnlL._SL500_.jpg"
+    "https://m.media-amazon.com/images/I/41G9XuUtspL._SL500_.jpg",
+    "https://m.media-amazon.com/images/I/51+wf4Pg8lL._SL500_.jpg",
+    "https://m.media-amazon.com/images/I/51XtbJLw19L._SL500_.jpg",
+    "https://m.media-amazon.com/images/I/41fObfeDX8L._SL500_.jpg",
+    "https://m.media-amazon.com/images/I/41sMoxA0xDL._SL500_.jpg"
   ],
   "title_raw": "Keychron K10 Pro Wireless Custom Mechanical Keyboard Full-Size Layout | QMK Programmable Bluetooth/Wired White Backlit with Hot-swappable Keychron Brown Switch for Mac Windows Linux",
   "title_clean": "Keychron K10 Pro Wireless Custom Mechanical Keyboard Full-Size Layout",
-  "price_usd": 99.99,
-  "price_display": "$99.99",
-  "was_price_usd": null,
-  "was_price_label": null,
-  "savings_percent": null,
+  "price_usd": 69.99,
+  "price_display": "$69.99",
+  "was_price_usd": 99.99,
+  "was_price_label": "Typical price:",
+  "savings_percent": 30,
   "deal_badge": null,
   "deal_end": null,
   "has_offer": true,
   "availability_type": "IN_STOCK",
   "availability_message": "In Stock",
-  "fetched_at": "2026-12-04T19:03:04.785176+00:00"
+  "fetched_at": "2026-12-18T16:14:37.796104+00:00"
 }

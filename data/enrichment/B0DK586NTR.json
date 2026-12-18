@@ -12,15 +12,15 @@
   ],
   "title_raw": "Bonavita 8 Cup Drip Coffee Maker Machine, One-Touch Pour Over, Auto Pause Brewing with Stainless Steel Double Wall Thermal Carafe, SCA Certified, Dishwasher Safe, BV1901TS",
   "title_clean": "Bonavita 8 Cup Drip Coffee Maker Machine",
-  "price_usd": null,
-  "price_display": null,
-  "was_price_usd": null,
-  "was_price_label": null,
-  "savings_percent": null,
+  "price_usd": 151.96,
+  "price_display": "$151.96",
+  "was_price_usd": 189.99,
+  "was_price_label": "List Price:",
+  "savings_percent": 20,
   "deal_badge": null,
   "deal_end": null,
   "has_offer": true,
-  "availability_type": "OUT_OF_STOCK",
-  "availability_message": "Currently unavailable.",
-  "fetched_at": "2026-12-04T19:03:04.765216+00:00"
+  "availability_type": "IN_STOCK",
+  "availability_message": "In Stock",
+  "fetched_at": "2026-12-18T16:14:37.775607+00:00"
 }
