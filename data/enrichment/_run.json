@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T16:14:40.494879+00:00",
+  "fetched_at": "2026-12-19T15:28:43.233612+00:00",
   "requested": [
     "B09TQZP9CL",
     "B0BGVYQ8CC",
@@ -377,7 +377,7 @@
     },
     "B0BN2MGV5H": {
       "has_offer": true,
-      "availability_type": "IN_STOCK"
+      "availability_type": "LEADTIME"
     },
     "B01D8DAYII": {
       "has_offer": true,
@@ -477,7 +477,7 @@
     },
     "B099TJGJ91": {
       "has_offer": true,
-      "availability_type": "IN_STOCK"
+      "availability_type": "IN_STOCK_SCARCE"
     },
     "B0CY6S748H": {
       "has_offer": true,
@@ -537,7 +537,7 @@
     },
     "B095HZYNFM": {
       "has_offer": true,
-      "availability_type": "IN_STOCK_SCARCE"
+      "availability_type": "OUT_OF_STOCK"
     },
     "B0047BIWSK": {
       "has_offer": true,
@@ -553,11 +553,11 @@
     },
     "B09P2RKRWX": {
       "has_offer": true,
-      "availability_type": "IN_STOCK_SCARCE"
+      "availability_type": "OUT_OF_STOCK"
     },
     "B0B5JMNGNQ": {
       "has_offer": true,
-      "availability_type": "IN_STOCK_SCARCE"
+      "availability_type": "IN_STOCK"
     },
     "B0954PQDM8": {
       "has_offer": true,
@@ -701,7 +701,7 @@
     },
     "B0DNMLK6SC": {
       "has_offer": true,
-      "availability_type": "IN_STOCK"
+      "availability_type": "IN_STOCK_SCARCE"
     },
     "B0CJWTL482": {
       "has_offer": true,
@@ -725,7 +725,7 @@
     },
     "B073ZGWN12": {
       "has_offer": true,
-      "availability_type": "IN_STOCK_SCARCE"
+      "availability_type": "AVAILABLE_DATE"
     },
     "B0BBYNPV33": {
       "has_offer": true,
@@ -809,7 +809,7 @@
     },
     "B0B6GLQJMV": {
       "has_offer": true,
-      "availability_type": "IN_STOCK_SCARCE"
+      "availability_type": "OUT_OF_STOCK"
     },
     "B0F189FV7K": {
       "has_offer": true,
@@ -1037,7 +1037,7 @@
     },
     "B0GQLYR8FB": {
       "has_offer": true,
-      "availability_type": "IN_STOCK_SCARCE"
+      "availability_type": "OUT_OF_STOCK"
     },
     "B00DYN0438": {
       "has_offer": true,
@@ -1049,15 +1049,15 @@
     },
     "B09XS7JWHH": {
       "has_offer": true,
-      "availability_type": "IN_STOCK_SCARCE"
+      "availability_type": "AVAILABLE_DATE"
     },
     "B0CCZ1L489": {
       "has_offer": true,
-      "availability_type": "IN_STOCK_SCARCE"
+      "availability_type": "AVAILABLE_DATE"
     },
     "B0DGJC52FP": {
       "has_offer": true,
-      "availability_type": "OUT_OF_STOCK"
+      "availability_type": "IN_STOCK_SCARCE"
     },
     "B0C3KWT5V6": {
       "has_offer": true,
@@ -1101,7 +1101,7 @@
     },
     "B0D14FMFZD": {
       "has_offer": true,
-      "availability_type": "IN_STOCK_SCARCE"
+      "availability_type": "OUT_OF_STOCK"
     },
     "B0CRCVKNHR": {
       "has_offer": true,
@@ -1137,7 +1137,7 @@
     },
     "B0C87Q4R51": {
       "has_offer": true,
-      "availability_type": "IN_STOCK_SCARCE"
+      "availability_type": "AVAILABLE_DATE"
     },
     "B0BCWNQPQ7": {
       "has_offer": true,
@@ -1221,7 +1221,7 @@
     },
     "B0D1YL9TRK": {
       "has_offer": true,
-      "availability_type": "IN_STOCK_SCARCE"
+      "availability_type": "OUT_OF_STOCK"
     },
     "B0CDC6H66Y": {
       "has_offer": true,
@@ -1233,7 +1233,7 @@
     },
     "B0DGJ2NM9S": {
       "has_offer": true,
-      "availability_type": "OUT_OF_STOCK"
+      "availability_type": "IN_STOCK_SCARCE"
     },
     "B0BS1T9J4Y": {
       "has_offer": true,
@@ -1249,7 +1249,7 @@
     },
     "B0CHN2F11G": {
       "has_offer": true,
-      "availability_type": "IN_STOCK_SCARCE"
+      "availability_type": "IN_STOCK"
     },
     "B08B3X9CKH": {
       "has_offer": true,
@@ -1289,7 +1289,7 @@
     },
     "B0DZ77D5HL": {
       "has_offer": true,
-      "availability_type": "IN_STOCK_SCARCE"
+      "availability_type": "OUT_OF_STOCK"
     },
     "B0DZ76BN5D": {
       "has_offer": true,
@@ -1301,7 +1301,7 @@
     },
     "B0D3J98W75": {
       "has_offer": true,
-      "availability_type": "OUT_OF_STOCK"
+      "availability_type": "IN_STOCK_SCARCE"
     },
     "B0BHZWT2FR": {
       "has_offer": true,
