@@ -12,15 +12,15 @@
   ],
   "title_raw": "Secretlab Titan Evo XL Black Gaming Chair - Leatherette, Ergonomic | Lumbar Support, High Back, Reclining, Magnetic Head Pillow, Big & Tall (Up to 395 lbs), 4D Armrests, Height Adjustable, Basic",
   "title_clean": "Secretlab Titan Evo XL Black Gaming Chair",
-  "price_usd": 729.0,
-  "price_display": "$729.00",
+  "price_usd": null,
+  "price_display": null,
   "was_price_usd": null,
   "was_price_label": null,
   "savings_percent": null,
   "deal_badge": null,
   "deal_end": null,
   "has_offer": true,
-  "availability_type": "IN_STOCK",
-  "availability_message": "In Stock",
-  "fetched_at": "2026-12-19T15:28:40.328808+00:00"
+  "availability_type": "OUT_OF_STOCK",
+  "availability_message": "Currently unavailable.",
+  "fetched_at": "2026-12-20T15:42:08.748121+00:00"
 }

@@ -12,15 +12,15 @@
   ],
   "title_raw": "Bitvae ADA Accepted Electric Toothbrush, 60-Day Battery Travel Toothbrush | Adults and Kids, 5 Modes, 8 Heads, Travel Case & Holder, Rechargeable Power, Smart Timer, IPX7 Waterproof, Shadow Black",
   "title_clean": "Bitvae ADA Accepted Electric Toothbrush",
-  "price_usd": 9.99,
-  "price_display": "$9.99",
-  "was_price_usd": 14.99,
-  "was_price_label": "Typical price:",
-  "savings_percent": 33,
+  "price_usd": null,
+  "price_display": null,
+  "was_price_usd": null,
+  "was_price_label": null,
+  "savings_percent": null,
   "deal_badge": null,
   "deal_end": null,
   "has_offer": true,
-  "availability_type": "IN_STOCK_SCARCE",
-  "availability_message": "Only 7 left in stock - order soon.",
-  "fetched_at": "2026-12-19T15:28:40.312164+00:00"
+  "availability_type": "OUT_OF_STOCK",
+  "availability_message": "Currently unavailable.",
+  "fetched_at": "2026-12-20T15:42:08.742836+00:00"
 }
