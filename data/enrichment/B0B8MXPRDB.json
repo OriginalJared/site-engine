@@ -12,15 +12,15 @@
   ],
   "title_raw": "EF ECOFLOW Portable Power Station RIVER 2, 256Wh 300W | EF ECOFLOW Portable Power Station RIVER 2, 256Wh 300W",
   "title_clean": "EF ECOFLOW Portable Power Station RIVER 2, 256Wh 300W",
-  "price_usd": 229.0,
-  "price_display": "$229.00",
-  "was_price_usd": 319.0,
-  "was_price_label": "List Price:",
-  "savings_percent": 28,
+  "price_usd": null,
+  "price_display": null,
+  "was_price_usd": null,
+  "was_price_label": null,
+  "savings_percent": null,
   "deal_badge": null,
   "deal_end": null,
   "has_offer": true,
-  "availability_type": "AVAILABLE_DATE",
-  "availability_message": "",
-  "fetched_at": "2026-12-20T15:42:08.750984+00:00"
+  "availability_type": "OUT_OF_STOCK",
+  "availability_message": "Currently unavailable.",
+  "fetched_at": "2026-12-21T19:49:16.510479+00:00"
 }

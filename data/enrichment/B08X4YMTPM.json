@@ -20,7 +20,7 @@
   "deal_badge": null,
   "deal_end": null,
   "has_offer": true,
-  "availability_type": "IN_STOCK",
-  "availability_message": "In Stock",
-  "fetched_at": "2026-12-20T15:42:08.738423+00:00"
+  "availability_type": "IN_STOCK_SCARCE",
+  "availability_message": "Only 2 left in stock - order soon.",
+  "fetched_at": "2026-12-21T19:49:16.470905+00:00"
 }

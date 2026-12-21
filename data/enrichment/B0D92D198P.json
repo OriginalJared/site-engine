@@ -12,15 +12,15 @@
   ],
   "title_raw": "Nike Pegasus 41 Men's Road Running Shoes (FD2722-104, Black/Anthracite/Black) Size 10",
   "title_clean": "Nike Pegasus 41 Men's Road Running Shoes (FD2722-104",
-  "price_usd": null,
-  "price_display": null,
+  "price_usd": 119.44,
+  "price_display": "$119.44",
   "was_price_usd": null,
   "was_price_label": null,
   "savings_percent": null,
   "deal_badge": null,
   "deal_end": null,
   "has_offer": true,
-  "availability_type": "OUT_OF_STOCK",
-  "availability_message": "Currently unavailable.",
-  "fetched_at": "2026-12-20T15:42:08.752926+00:00"
+  "availability_type": "IN_STOCK_SCARCE",
+  "availability_message": "Only 1 left in stock - order soon.",
+  "fetched_at": "2026-12-21T19:49:16.515210+00:00"
 }
