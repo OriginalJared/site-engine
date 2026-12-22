@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T19:49:19.626082+00:00",
+  "checked_at": "2026-12-22T17:33:48.168886+00:00",
   "results": [
     {
       "asin": "B0GR1JTFP8",
@@ -44,7 +44,7 @@
       "title": "Lenovo 2026 ThinkPad X1 Carbon Gen 14 with Core Ultra 5 335, OLED Non-Touch | 512GB SSD, 32GB LPDDR5X-8533MT/s RAM, Intel Series 3 vPro Processor, 14\" 2.8K VRR 30-120Hz OLED, 3X Thunderbolt 4-21V7006DUS",
       "has_offer": true,
       "availability": "IN_STOCK",
-      "price": "$1,899.00"
+      "price": "$1,889.00"
     },
     {
       "asin": "B0HF6JLFS2",
@@ -70,8 +70,8 @@
       "expected": "Acer Chromebook Plus 514",
       "title": "Acer Chromebook Plus 514 Laptop, 14\" WUXGA IPS Touch Matte Display | Intel Core i3-1315U, 8GB LPDDR5, 256GB SSD, Wi-Fi 7, FHD Camera, Chrome OS, 1920 x 1080, CB514-5HT-33RD, Google AI",
       "has_offer": true,
-      "availability": "IN_STOCK",
-      "price": "$505.31"
+      "availability": "IN_STOCK_SCARCE",
+      "price": "$494.99"
     },
     {
       "asin": "B0G1S7C7J4",
@@ -116,7 +116,7 @@
       "title": "Jasion EB5 Electric Bike for Adults 1000W Peak, 26\" Mountain Ebike 7-Speed | Removable Battery Commuting Electric Mountain Bike,Up to 40Miles,Front Fork Suspension Ebike",
       "has_offer": true,
       "availability": "IN_STOCK",
-      "price": "$309.99"
+      "price": "$315.99"
     },
     {
       "asin": "B0GKNQRS57",
@@ -125,7 +125,7 @@
       "title": "Heybike Ranger 2.0 Folding Electric Bike for Adults, 2000W Peak Motor Ebike | 600Wh Removable Battery, Up to 30+MPH & 70 Miles, 20\" Fat Tire All-Terrain E Bike, Step-Thru Foldable Electric Bicycle-BG",
       "has_offer": true,
       "availability": "IN_STOCK_SCARCE",
-      "price": "$699.99"
+      "price": "$749.99"
     },
     {
       "asin": "B0C1VN5VPN",

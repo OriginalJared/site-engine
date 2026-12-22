@@ -1,9 +1,9 @@
 {
   "asin": "B0GVL2N9HF",
-  "image": "https://m.media-amazon.com/images/I/518wonnIwTL._SL500_.jpg",
+  "image": "https://m.media-amazon.com/images/I/51SX9aE7XXL._SL500_.jpg",
   "image_hi": null,
   "gallery": [
-    "https://m.media-amazon.com/images/I/518wonnIwTL._SL500_.jpg",
+    "https://m.media-amazon.com/images/I/51SX9aE7XXL._SL500_.jpg",
     "https://m.media-amazon.com/images/I/41lLDD7hc7L._SL500_.jpg",
     "https://m.media-amazon.com/images/I/51-GJCAk1TL._SL500_.jpg",
     "https://m.media-amazon.com/images/I/41oZ103WkiL._SL500_.jpg",
@@ -12,8 +12,8 @@
   ],
   "title_raw": "Jasion EB5 Electric Bike for Adults 1000W Peak, 26\" Mountain Ebike 7-Speed | Removable Battery Commuting Electric Mountain Bike,Up to 40Miles,Front Fork Suspension Ebike",
   "title_clean": "Jasion EB5 Electric Bike for Adults 1000W Peak",
-  "price_usd": 309.99,
-  "price_display": "$309.99",
+  "price_usd": 315.99,
+  "price_display": "$315.99",
   "was_price_usd": null,
   "was_price_label": null,
   "savings_percent": null,
@@ -22,5 +22,5 @@
   "has_offer": true,
   "availability_type": "IN_STOCK",
   "availability_message": "In Stock",
-  "fetched_at": "2026-12-21T19:49:16.481430+00:00"
+  "fetched_at": "2026-12-22T17:33:45.336547+00:00"
 }

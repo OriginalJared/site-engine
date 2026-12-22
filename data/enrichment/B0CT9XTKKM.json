@@ -12,15 +12,15 @@
   ],
   "title_raw": "JBL Tune 770NC - Wireless Over-Ear Headphones - Black | Adaptive Noise Cancelling with Smart Ambient, Bluetooth 53 with LE Audio, JBL Pure Bass Sound",
   "title_clean": "JBL Tune 770NC - Wireless Over-Ear Headphones - Black",
-  "price_usd": null,
-  "price_display": null,
+  "price_usd": 149.95,
+  "price_display": "$149.95",
   "was_price_usd": null,
   "was_price_label": null,
   "savings_percent": null,
   "deal_badge": null,
   "deal_end": null,
   "has_offer": true,
-  "availability_type": "OUT_OF_STOCK",
-  "availability_message": "Currently unavailable.",
-  "fetched_at": "2026-12-21T19:49:16.508084+00:00"
+  "availability_type": "IN_STOCK_SCARCE",
+  "availability_message": "Only 3 left in stock - order soon.",
+  "fetched_at": "2026-12-22T17:33:45.345318+00:00"
 }
